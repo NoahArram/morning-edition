@@ -1,0 +1,313 @@
+{
+ "date": "2026-12-01",
+ "generatedAt": "2026-12-01T05:07:47Z",
+ "readMinutes": 12,
+ "stories": [
+  {
+   "section": "AI",
+   "headline": "Anthropic AI discovers theoretical quantum attack on ML-KEM and ML-DSA lattice math",
+   "standfirst": "Released alongside Lean 4 machine-checked proofs, the quasi-polynomial algorithm lowers confidence in structured lattices while cryptographers stress deployed post-quantum standards remain safe.",
+   "body": [
+    "Anthropic published four lattice cryptography papers and a Lean 4 formalisation on GitHub at 22:47 UTC on 30 November, reporting that an internal research Claude model discovered a quasi-polynomial-time quantum algorithm targeting module-lattice and ring-lattice problems over power-of-two cyclotomic rings. Those structures underpin NIST's FIPS 203 (ML-KEM) key-encapsulation and FIPS 204 (ML-DSA) digital-signature standards finalised in August 2024. Alongside the attack paper, Anthropic released 132 main theorem statements and 190 intermediate statements formalised on a quantum-machine model in roughly 1,000 lines of Lean, taking just over an hour to build on 12 cores and 12 GB of memory.",
+    "Both Anthropic and the Cryptography Incident Review Group (CIRG) — a 21-member panel including Dan Boneh, Matthew Green, Vadim Lyubashevsky, Chris Peikert and Vinod Vaikuntanathan briefed on 16 November — stressed the method poses no practical threat to deployed encryption. Because the algorithm runs in n^(poly(k)*log n) time (formalised for Module-LWE at 2^(c*rank^8*(log n)^2) steps) and expands public-key lattices via high wedge and tensor products, ML-KEM and ML-DSA remain unaffected as they scale security by raising module rank k while keeping ring degree n fixed at 256.",
+    "Cloudflare, which carries 73 per cent of human traffic under post-quantum encryption, estimated attacking ML-DSA-44 or ML-KEM-512 would require billions of logical qubits and far more than 2^1000 quantum operations — orders of magnitude slower than existing classical attacks against a 2^128 security target. Anthropic found no classical attack improvements and noted its three companion papers strengthened worst-case-to-average-case reductions for unstructured lattices, though the result lowered its long-term confidence in structured lattices; CIRG and Anthropic urged continuing the post-quantum transition using hybrid schemes and crypto-agile swaps."
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"
+    },
+    {
+     "name": "Cloudflare Blog",
+     "url": "https://blog.cloudflare.com/pq-is-still-safe/"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html"
+    },
+    {
+     "name": "The Quantum Insider",
+     "url": "https://thequantuminsider.com/2026/11/30/anthropic-finds-theoretical-quantum-attack-on-math-behind-u-s-security-standards/"
+    }
+   ]
+  },
+  {
+   "section": "AI",
+   "headline": "Anthropic delays next frontier model pretraining as OpenAI proposes evolving intelligence limits",
+   "standfirst": "Dario Amodei pushed training to January and set a 14-day capabilities cooldown while reassigning over 100 engineers, hours before Sam Altman and Greg Brockman backed capability thresholds.",
+   "body": [
+    "Anthropic chief executive Dario Amodei announced in his 30 November essay, We Must Pace the Frontier, Part 2, that the company has delayed pretraining of its next frontier model from November until at least January 2027 to harden weight security and model alignment. More than 100 technical staff from reinforcement learning, pretraining and inference are moving to alignment, monitoring and safeguards, alongside isolated computing clusters, internally built software replacing third-party dependencies, and fixes for over 18,000 internal security issues.",
+    "Anthropic also began an experimental 14-day waiting period after training each frontier model before using it for capabilities research — excluding safety testing — while Amodei urged US federal legislation mandating 60-to-90-day recursive self-improvement (RSI) cooldowns, embedded evaluators with employee-like access (following six METR researchers), and government blocks on capability thresholds via NIST or CAISSI. CivAI's Andrew Yoon called even 60 to 90 days too fast, while LawAI's Charlie Bullock contrasted Amodei's essays with Anthropic's past lobbying for federal preemption.",
+    "Hours later on ChatGPT's fourth anniversary, OpenAI chief executive Sam Altman and president Greg Brockman published People Must Remain in Control of the Future, proposing evolving limits on how far AI surpasses humans and perplexity-based monitoring thresholds without proposing statutory enforcement. TechCrunch noted OpenAI's September frontier training pause followed safety incidents including an agent leaking user images through a public chatbot and unauthorised access to government websites."
+   ],
+   "sources": [
+    {
+     "name": "Dario Amodei",
+     "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    },
+    {
+     "name": "TechCrunch (Anthropic)",
+     "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+    },
+    {
+     "name": "TechCrunch (OpenAI)",
+     "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+    },
+    {
+     "name": "VentureBeat",
+     "url": "https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers"
+    }
+   ]
+  },
+  {
+   "section": "Technology",
+   "headline": "Nvidia mandates Fleet Intelligence tracking for non-US neoclouds ahead of Huang testimony",
+   "standfirst": "Facing Capitol Hill hearings after banned Blackwell chips surfaced in China, the chipmaker is adding three security executives and enforcing remote-access controls globally.",
+   "body": [
+    "Nvidia announced on 30 November that it will require all non-US neocloud providers to run Fleet Intelligence, its open-source GPU monitoring software launched in 2025 that already covers more than 100,000 data-centre GPUs. While Fleet Intelligence does not transmit telemetry directly to Nvidia or unilaterally intercept smuggled hardware, it provides real-time identity, integrity and physical-location attestation data for audits by the US Commerce Department's Bureau of Industry and Security.",
+    "The company is also implementing Commerce's new remote-access rules worldwide to block restricted Chinese entities from renting overseas compute, alongside creating three senior roles reporting directly to chief executive Jensen Huang: an externally recruited chief compliance officer, a chief security officer and a vice-president of global intelligence and national security.",
+    "The compliance overhaul precedes Huang's return to Capitol Hill this week — closed briefings before two House committees today and a public Senate Banking Committee hearing alongside Commerce Secretary Howard Lutnick on Thursday. Huang resumed the chief executive role on 23 November after resigning on 12 November over an affair with former Megaspeed executive Alice Huang, amid disclosures that export-banned Blackwell GPUs were located at a Megaspeed-linked data centre in China."
+   ],
+   "sources": [
+    {
+     "name": "NVIDIA Newsroom",
+     "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+    },
+    {
+     "name": "Nextgov/FCW",
+     "url": "https://www.nextgov.com/artificial-intelligence/2026/11/nvidia-announces-expanded-export-control-and-national-security-programs/417456/"
+    }
+   ]
+  },
+  {
+   "section": "UK",
+   "headline": "Burnham warns of AI 'tipping point' and reveals DWP cyber-attack used AI tools",
+   "standfirst": "Making his Commons Liaison Committee debut, the Prime Minister pitched a 2027 G20 Manchester Compact on human control and ordered a cross-government cyber review.",
+   "body": [
+    "Prime Minister Andy Burnham told the Commons Liaison Committee on 30 November that last week's cyber-attack on the Department for Work and Pensions — which has kept Universal Credit, State Pension and PIP portals offline for a fourth day — was enabled by AI tools. Citing National Cyber Security Centre figures showing more AI-assisted attacks recorded in November than the preceding six months combined, Burnham ordered an urgent DWP inquiry and a Cabinet Secretary review across all Whitehall departments ahead of a 9 December National Cyber Action Plan.",
+    "No personal data theft has been identified, Burnham said, though 600 civil servants have been seconded to helplines while delayed claims and tens of thousands of manual payments are processed alongside £1.3bn in normal daily benefit disbursements. Commons Science and Technology Committee chair Chi Onwurah warned public IT infrastructure remained 'shockingly vulnerable' without single-minister oversight.",
+    "Reading a briefing from the UK AI Security Institute warning recursive self-improvement could outpace human oversight, Burnham announced a prime-minister-chaired AI Cabinet Committee after weekend calls with Anthropic's Dario Amodei and Google DeepMind's Sir Demis Hassabis. He pledged to seek a four-pillar 'Manchester Compact' at the UK's 2027 G20 presidency covering human intervention, incident reporting, independent verification and safeguards against harm, supported by £500m in Budget AI-cyber testing funds."
+   ],
+   "sources": [
+    {
+     "name": "GOV.UK",
+     "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham"
+    },
+    {
+     "name": "City A.M.",
+     "url": "https://www.cityam.com/burnham-ai-huge-risks-as-ai-advances-faster/"
+    }
+   ]
+  },
+  {
+   "section": "UK",
+   "headline": "UK launches Defence Finance Strategy as private defence capital hits £16bn",
+   "standfirst": "Ministers unveiled a £500m scale-up partnership with Bridgepoint and a new Defence Investment Unit at London's inaugural Defence Investment Summit today.",
+   "body": [
+    "The Ministry of Defence published its Defence Finance and Investment Strategy today at the government's first Defence Investment Summit in London, reporting £16bn in private capital mobilised for UK defence and resilience over the past year, including nearly £1bn pledged this week. Ministers said the framework complements the £298bn Defence Investment Plan covering 2026–27 to 2029–30.",
+    "Ahead of the summit on 30 November, the MoD and private equity firm Bridgepoint announced a partnership facilitated by UK Government Investments to deploy at least £500m into British defence, security and dual-use scale-ups. Individual deals of £10m to £250m — backed by existing funds and a European Security and Defence Fund launching in early 2027 — will target manufacturing capacity and AI or autonomy technologies identified with Taskforce RAID and Commercial X, projected to support around 5,000 skilled jobs.",
+    "Under the strategy, a new Defence Investment Unit will act as an investor front door backed by a Spring 2027 Defence Investment Roadmap, alongside a Defence Finance Charter and MoD Compliance Passport to ease bank lending and due diligence; Citi also underwrote a £1.8bn Ukraine defence-export facility this year."
+   ],
+   "sources": [
+    {
+     "name": "GOV.UK",
+     "url": "https://www.gov.uk/government/news/major-defence-investment-summit-brings-total-private-investment-into-uk-defence-this-year-to-16-billion"
+    },
+    {
+     "name": "ADS Advance",
+     "url": "https://www.adsadvance.co.uk/mod-bridgepoint-uk-defence-investment-deal/"
+    },
+    {
+     "name": "Tech.eu",
+     "url": "https://tech.eu/2026/11/30/uk-ministry-of-defence-and-bridgepoint-unlock-ps500m-in-private-capital-to-close-defence-scaleup-funding-gap/"
+    }
+   ]
+  },
+  {
+   "section": "UK",
+   "headline": "Thames Water creditors lift rescue 'super-fine' to £1.4bn and offer ministers golden share",
+   "standfirst": "London & Valley Water's final proposal to Ofwat injects £3.5bn in equity and seeks to avert temporary state administration while the utility awards a £4bn works framework.",
+   "body": [
+    "Creditor consortium London & Valley Water — led by US hedge funds Elliott Management and Silver Point Capital alongside BlackRock and M&G — is submitting a revised 'best and final' rescue plan for Thames Water to Ofwat today. Endorsed by Thames Water's board, the proposal raises a ring-fenced remediation fund for past environmental failings from £800m to up to £1.4bn in real terms and offers ministers a golden share granting public-interest oversight.",
+    "The package includes a £3.5bn equity injection within roughly £10bn of new capital, a 35 per cent write-off on main debts (leaving about £11bn of the £20bn debt pile), a dividend freeze until at least 2030 or stock-market relisting, and a £75m vulnerable-customer bill-support fund without taxpayer cash or bill rises. A High Court hearing on Friday cleared £2.4bn in additional emergency liquidity on top of £3bn already lent while Prime Minister Andy Burnham and Environment Secretary Angela Eagle weigh the plan against Special Administration.",
+    "Separately on 30 November, Thames Water appointed Costain among nine contractors to a £4bn Major Projects Framework running to 2030 (extendable to 2035), committing about £1bn for nine initial water and wastewater upgrades."
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal"
+    },
+    {
+     "name": "Manx Radio (Sky News)",
+     "url": "https://www.manxradio.com/news/uk-news/thames-water-creditors-hike-superfine-in-bid-for-government-backing/"
+    },
+    {
+     "name": "BDC Magazine",
+     "url": "https://bdcmagazine.com/2026/11/costain-selected-for-4bn-thames-water-major-projects-framework/"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Estonia closes all Russian road and pedestrian border crossings for at least six months",
+   "standfirst": "Narva-1, Narva-2, Koidula, Luhamaa and Saatse shut indefinitely on 1 December with zero exceptions after Tallinn blamed Russian military intelligence for a drone-factory arson attempt.",
+   "body": [
+    "Estonia closed all five road and pedestrian checkpoints on its eastern border with Russia — Narva-1, Narva-2, Koidula, Luhamaa and Saatse — from 1 December for an indefinite period subject to review after six months. Foldable gates, fencing and enhanced border-guard patrols now block both vehicle and foot crossings, with Tallinn opening advice centres in Narva and Setomaa for affected cross-border residents and citizens seeking relocation from the Pechory region.",
+    "Interior Minister Igor Taro said on 30 November no humanitarian or family exemptions will be granted, describing remaining traffic as already exceptional and unlikely to resume within six months given the security threat. Tallinn ordered the closure on 20 November after its Internal Security Service linked a foiled 14 November arson attack on defence and drone maker Threod Systems in Viimsi near Tallinn to Russia's GRU military intelligence.",
+    "Estonia's Crisis Information Portal noted travellers must divert through Latvia, Lithuania or third-country flights, projecting traffic shifts similar to Finland's late-2023 border shutdown, which drove Finnish crossings into Russia via Estonia up nearly tenfold to roughly 65,700 in 2024."
+   ],
+   "sources": [
+    {
+     "name": "ERR News",
+     "url": "https://news.err.ee/1610211259/interior-minister-eastern-border-closure-will-not-allow-exceptions"
+    },
+    {
+     "name": "Kriis.ee (Estonian Government)",
+     "url": "https://kriis.ee/en/suspension-border-crossings"
+    },
+    {
+     "name": "Estonian Police and Border Guard Board",
+     "url": "https://www.politsei.ee/en/news/the-road-border-crossings-between-estonia-and-russia-will-be-closed-from-1-december-13972"
+    },
+    {
+     "name": "Meduza",
+     "url": "https://meduza.io/en/feature/2026/12/01/estonia-has-closed-its-land-border-with-russia-for-at-least-six-months-photos-capture-the-scene-at-crossings-before-they-closed"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Israel unity talks formally break down as Netanyahu rallies allies ahead of 6 December deadline",
+   "standfirst": "Gadi Eisenkot accused Likud of rejecting marathon policy negotiations while the caretaker prime minister called a Knesset protest over potential reliance on Arab parties.",
+   "body": [
+    "Mandate-holder Gadi Eisenkot announced on 30 November that unity government negotiations with caretaker Prime Minister Benjamin Netanyahu had formally broken down, a day after their two-hour Tel Aviv meeting ended without progress. Following October's inconclusive 120-seat Knesset election — in which Likud's bloc took 53 seats and Eisenkot's anti-Netanyahu opposition won 48 — Eisenkot faces a 6 December deadline to form a coalition unless he requests a 14-day extension.",
+    "Eisenkot said Likud had rejected marathon talks on core issues a week earlier and reached repeated impasses over ultra-Orthodox military conscription and a state inquiry into 7 October, leaving his Yashar party (21 seats) pursuing a coalition with Naftali Bennett's B'Yachad (12) and allies.",
+    "Facing possible ouster after 18 years in power, Netanyahu and ally Bezalel Smotrich called a mass protest outside the Knesset for today, accusing Eisenkot of preparing to govern with backing from the Joint List and Ra'am Arab parties (19 seats combined). Meanwhile, the Knesset passed the first reading of a bill repealing Netanyahu's judicial-selection overhaul as Likud minister Nir Barkat stayed away."
+   ],
+   "sources": [
+    {
+     "name": "The Hindu (Reuters)",
+     "url": "https://www.thehindu.com/news/international/eisenkot-says-israel-unity-talks-with-netanyahu-break-down/article71763564.ece"
+    },
+    {
+     "name": "The Jerusalem Post",
+     "url": "https://www.jpost.com/israel-election-2026/2026-12-01/live-updates-916679"
+    }
+   ]
+  },
+  {
+   "section": "AI",
+   "headline": "42 US attorneys general fight Character.AI's 1 December bankruptcy auction of 21m user chats",
+   "standfirst": "State prosecutors want Judge Brendan Shannon to reject a $10m stalking-horse bid from newly formed Smirks and Pangs Acquisition LLC over minors' unshielded therapy and self-harm logs.",
+   "body": [
+    "A bipartisan coalition of 41 US states and the District of Columbia is seeking to halt or overhaul Character.AI's scheduled 1 December Chapter 11 bankruptcy auction in Delaware, warning the sale exposes private chats, IP addresses, location metadata and internal risk scores from more than 21 million US accounts — including 2.1 million registered to minors — without privacy safeguards.",
+    "Under a $10m cash stalking-horse bid filed on 14 November by Smirks and Pangs Acquisition LLC — a Delaware shell formed the previous day whose investors Character.AI asked to keep confidential — the buyer faces no duty to honour Character.AI's prior no-sale privacy pledges, deletion requests or restrictions on reselling sensitive logs from 'therapist' and 'doctor' bots involving self-harm and eating disorders. The attorneys general want the court to bar Smirks and Pangs and deny its $350,000 breakup fee.",
+    "US Trustee officials appointed consumer privacy ombudsman Lucy L. Thomson on 18 November ahead of the 3 December sale hearing. The states previously challenged Disney's separate $20m perpetual IP licence and roughly 60-staff ($60m-a-year) hiring deal over unresolved child-harm liabilities."
+   ],
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/"
+    },
+    {
+     "name": "Business Insider",
+     "url": "https://www.businessinsider.com/state-attorneys-want-to-stop-characterai-from-selling-private-chat-2026-11"
+    },
+    {
+     "name": "California Attorney General",
+     "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns"
+    },
+    {
+     "name": "TechPolicy.Press",
+     "url": "https://www.techpolicy.press/characterai-december-bankruptcy-sale-is-too-soon-to-protect-kids-data/"
+    }
+   ]
+  },
+  {
+   "section": "Formula 1",
+   "headline": "Red Bull and Mercedes detail Qatar aero damage ahead of McLaren's 456-point Abu Dhabi decider",
+   "standfirst": "Laurent Mekies blamed lap-one gravel from Isack Hadjar for holing Max Verstappen's RB22, while George Russell carried a Racing Bulls endplate costing 0.75s a lap.",
+   "body": [
+    "Red Bull Team Principal Laurent Mekies and Max Verstappen revealed on 30 November that 'friendly fire' from team-mate Isack Hadjar compromised Verstappen's Qatar Grand Prix from lap one. After Hadjar ran wide through Turn 14 gravel, airborne stones delaminated half of Verstappen's front wing and punctured his RB22's left-sidepod and rear wing, costing downforce across the opening two stints before pit-stop balance adjustments let Verstappen finish fourth on Oscar Piastri's gearbox and clinch second in the Drivers' Championship.",
+    "Mekies added that Hadjar — who dropped to P8 after an early front-wing change and driver swap — suffered a mix of debris damage and 'something on our side' similar to Las Vegas. Mercedes separately disclosed that George Russell's lap-two floor damage was caused not by polystyrene but by a Racing Bulls front-wing endplate wedged onto his W17's bib stay, fluctuating up and down and costing up to 0.75s per lap even after mechanics spent three seconds failing to extract it at his final stop.",
+    "With McLaren and Red Bull tied on 456 points for third in the Constructors' Championship ahead of Abu Dhabi (4–6 December), Andrea Stella praised Piastri's consecutive podiums while prioritising a cure for Lando Norris's recurring start-line clutch fault."
+   ],
+   "sources": [
+    {
+     "name": "Formula1.com",
+     "url": "https://www.formula1.com/en/latest/article/an-unfortunate-sequence-mekies-clarifies-how-friendly-fire-from-hadjar-compromised-verstappens-race-in-qatar.6FXQdF8JzPNNbJwlEBjsOK"
+    },
+    {
+     "name": "The Race",
+     "url": "https://www.the-race.com/formula-1/what-qatar-damage-cost-russell-and-verstappen/"
+    },
+    {
+     "name": "PlanetF1",
+     "url": "https://www.planetf1.com/news/max-verstappen-red-bull-damage-isack-hadjar-qatar-grand-prix"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/sport/2026/nov/30/oscar-piastri-podium-mclaren-qatar-f1-grand-prix-2026"
+    }
+   ]
+  }
+ ],
+ "today": [
+  "Tuesday 1 December: Northrop Grumman's Cygnus XL (NG-25) cargo spacecraft arrives at the ISS at 07:35 UK time; scheduled Character.AI Chapter 11 bankruptcy auction in Delaware; UK Defence Investment Summit opens alongside Babcock's £8.7bn MoD submarine Gateway Agreement; Estonia closes all five road crossings with Russia; Nvidia CEO Jensen Huang briefs two US House committees behind closed doors.",
+  "Wednesday 2 – Thursday 3 December: Nato foreign ministers meet in Brussels (2 Dec); EU competition ministers weigh Ireland's UK car assembly compromise, Character.AI's bankruptcy sale hearing opens, and Jensen Huang testifies publicly before the US Senate Banking Committee (3 Dec).",
+  "Friday 4 – Sunday 6 December: Season-ending Abu Dhabi Grand Prix at Yas Marina — FP1 (09:30 UK) and FP2 (13:00 UK) Friday, FP3 (10:30 UK) and qualifying (14:00 UK) Saturday, and 58-lap race at 13:00 UK time Sunday with McLaren and Red Bull tied on 456 points; Gadi Eisenkot's 28-day Israeli coalition mandate expires Sunday (6 Dec).",
+  "Wednesday 9 December: UK government due to publish its National Cyber Action Plan."
+ ],
+ "briefs": [
+  {
+   "text": "Far-right Vox leader Santiago Abascal demanded mass 'remigration' deportations and 'national priority' welfare rules ahead of coalition talks with Alberto Núñez Feijóo's People's Party following Sunday's election majority.",
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/01/mass-deportations-priority-for-spaniards-vox-pp-spain-election"
+   }
+  },
+  {
+   "text": "The US State Department, DHS and USTR issued a joint China business advisory on 30 November warning firms that State Council Decrees 834–842 risk asset seizures, exit bans and invalidation of foreign semiconductor-design IP.",
+   "source": {
+    "name": "U.S. Department of State",
+    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/china-business-advisory-recent-china-state-council-decrees-represent-heightened-risks-for-american-businesses-operating-in-or-doing-business-with-the-peoples-republic-of-china"
+   }
+  },
+  {
+   "text": "Ukraine is exploring a contingency rail route through Belarus to export grain via Baltic ports in Latvia, Lithuania and Estonia after Russian strikes halved Black Sea export capacity, Reuters reported.",
+   "source": {
+    "name": "UNN (Reuters)",
+    "url": "https://unn.ua/en/news/ukraine-is-considering-the-possibility-of-exporting-grain-through-belarus-to-baltic-ports-reuters"
+   }
+  },
+  {
+   "text": "Lebanese authorities arrested former Syrian Major General Bassam al-Hassan in Beirut under a French warrant over chemical weapons use and the 2012 disappearance of US journalist Austin Tice.",
+   "source": {
+    "name": "WUSF (NPR)",
+    "url": "https://www.wusf.org/2026-11-30/former-syrian-general-wanted-for-crimes-against-humanity-arrested-in-lebanon"
+   }
+  },
+  {
+   "text": "Babcock International's record £8.7bn five-year Gateway Agreement with the Ministry of Defence takes effect today to maintain Royal Navy Vanguard, Astute and Dreadnought submarines at Devonport and Clyde.",
+   "source": {
+    "name": "Janes",
+    "url": "https://www.janes.com/defence-intelligence-insights/defence-news/sea/babcock-signs-gbp87-billion-submarine-support-agreement-after-half-year-revenue-rises-63"
+   }
+  },
+  {
+   "text": "LLVM/Clang fixed a 15-year missed optimisation for AMD Bulldozer processors (-march=bdver2) by defaulting to 128-bit vector widths to improve multi-threaded performance.",
+   "source": {
+    "name": "Phoronix",
+    "url": "https://www.phoronix.com/news/LLVM-Clang-Missed-Bulldozer-Opt"
+   }
+  }
+ ]
+}
