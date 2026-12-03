@@ -1,0 +1,298 @@
+{
+ "date": "2026-12-03",
+ "generatedAt": "2026-12-03T05:11:00Z",
+ "readMinutes": 13,
+ "stories": [
+  {
+   "section": "World",
+   "headline": "Russian Banderol strike kills six at Kharkiv bus station as Rubio warns Nato war risks 'metastasising'",
+   "standfirst": "Deadly daytime attacks across Kharkiv, Kyiv and Zaporizhzhia coincided with Brussels ministerial talks where Washington signalled openness to intercepting Russian missiles over Ukrainian airspace.",
+   "body": [
+    "A Russian jet-powered Banderol missile struck a central bus station in Kharkiv's Osnovyanskyi district during Wednesday morning rush hour, killing at least six civilians and wounding 12 to 13 others, Ukrainian officials said. Regional head Oleh Syniehubov reported damage to the terminal, 13 buses, 23 cars and roughly 200 surrounding windows, while President Volodymyr Zelenskyy condemned the strike as 'terror for the sake of terror'.",
+    "At least 11 people were killed across Ukraine on Wednesday, with further daytime strikes hitting Kyiv — where officials initially reported two dead and 27 injured alongside a fire near the National Opera, before Zelenskyy cited eight dead and damage to the German Embassy — and Zaporizhzhia, where glide bombs struck a residential block, killing four and injuring 14. Overnight attacks also damaged a Kyivstar office in Dnipro, railway infrastructure in Vinnytsia and Kharkiv, port facilities in Odesa and power equipment in Chernihiv, while Russia's Defence Ministry claimed air defences downed 852 Ukrainian drones overnight, including 124 approaching Moscow.",
+    "In Brussels, US Secretary of State Marco Rubio warned Nato foreign ministers that the conflict risks 'metastasising and spreading to other places' after three Russian Kh-101 cruise missiles crashed in Poland last month and a Russian drone struck seven kilometres from the Polish border on 30 November. Speaking on Poland's proposal to intercept incoming Russian projectiles over Ukrainian territory, Rubio said he did not know 'why that would be controversial' if coordinated with Kyiv, though Nato Secretary General Mark Rutte confirmed the 32-member alliance had reached no consensus."
+   ],
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/russian-attack-on-bus-station-in-kharkiv/article71770554.ece"
+    },
+    {
+     "name": "The Kyiv Independent (Kharkiv)",
+     "url": "https://kyivindependent.com/russian-missile-strike-on-kharkiv-bus-station-kills-6-injures-13/"
+    },
+    {
+     "name": "The Kyiv Independent (Nato)",
+     "url": "https://kyivindependent.com/i-dont-see-why-that-would-be-controversial-rubio-signals-openness-to-intercepting-russian-missiles-over-ukraine/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/02/russia-ukraine-war-nato-marco-rubio-europe"
+    }
+   ]
+  },
+  {
+   "section": "Technology",
+   "headline": "Nvidia top lawyer Tim Teter contradicts Jensen Huang in House testimony ahead of Senate hearing",
+   "standfirst": "Lawmakers said the general counsel knew answers where Huang claimed ignorance, revealing he pushed back against hiring Alice Huang and shared draft H200 security terms with Chinese tech giants.",
+   "body": [
+    "House Foreign Affairs Committee chair Brian Mast said on Wednesday that Nvidia general counsel Tim Teter 'absolutely' contradicted chief executive Jensen Huang during roughly nine hours of closed-door transcribed testimony, a day after Huang's own marathon House interview. Mast said Teter was forthright on questions where Huang had replied 'I don't know' or 'I don't recall', though House China Select Committee chair John Moolenaar criticised Teter's 'alarming cluelessness about China's espionage efforts' and cited a secret Nvidia–China Mellanox deal not to onshore critical technology to the United States.",
+    "According to committee takeaways and ranking Democrat Gregory Meeks, Teter testified that suspected Chinese intelligence asset Alice Huang approached Nvidia staff in May 2026 during Donald Trump's Beijing visit seeking a China government-relations job, a move Teter urged Jensen Huang against. Teter also questioned Huang's motives regarding Singapore cloud firm Megaspeed, admitting he held 'personal feelings' about Huang's 23 November reinstatement because information was withheld, and confirmed he shared Commerce Under Secretary Jeffrey Kessler's draft H200 national-security conditions with Alibaba and ByteDance — and possibly Tencent and Baidu — for edits before relaying their request to use suspected front firms Maginfra and New Matrix.",
+    "Teter confirmed Nvidia blocked Megaspeed and Speedmatrix in October 2025 and Alice Huang's network in November, but conceded it may not have notified Southeast Asian OEM distributors. Ahead of Huang's public Senate Banking Committee hearing today, Senate chair Tim Scott ordered Commerce Secretary Howard Lutnick to preserve Megaspeed, Nvidia and Super Micro records, including all BIS 'is informed' letters issued under 15 C.F.R. Part 744 since January 2025."
+   ],
+   "sources": [
+    {
+     "name": "House Foreign Affairs Committee",
+     "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-nvidia-general-counsel-tim-teter-s-transcribed-interview-with-the-house-foreign-affairs-committee"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/nvidia-lawyer-tim-teter-contradicted-jensen-huang-interview/"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/02/government-warn-nvidia-jensen-huang-hearings-testimony-congress/"
+    }
+   ]
+  },
+  {
+   "section": "Technology",
+   "headline": "AWS unveils Trainium3SR SRAM decode chip, 1.6 Tbps Nitro v7 and open-weights Amazon Ergo",
+   "standfirst": "Targeting agentic inference bottlenecks at re:Invent, Amazon paired prefill-decode silicon disaggregation with six Graviton5 instance types and upgraded Trainium4 projections for late 2027.",
+   "body": [
+    "Amazon Web Services used its re:Invent keynotes on 1–2 December to unveil Trainium3SR, a specialised SRAM-based AI processor designed to pair with Trainium3 in a disaggregated all-AWS inference stack. While Trainium3 processes compute-bound prompt prefill, Trainium3SR handles memory-bound token decoding, entering limited preview as AWS seeks to close a custom-silicon gap previously bridged via Cerebras.",
+    "On the software side, AWS released Amazon Ergo, an open-weights mixture-of-experts model built by Amazon Frontier Model Research for software engineering and agentic tool use, available on Bedrock, SageMaker AI and Hugging Face. AWS reported Ergo generates over 400 output tokens per second on Trainium3 and up to 2,200 tokens per second when paired with Trainium3SR, claiming 50 per cent higher speed and 10 per cent lower cost than Moonshot's Kimi K3.1 Pro on internal FMR-Bench coding comparisons.",
+    "Chief executive Matt Garman also introduced seventh-generation Nitro v7 offload cards delivering 1.6 Tbps bandwidth per card (4x Nitro v6), 10x the message-passing rate and 50 per cent higher packets per second, alongside six Graviton5 Arm instances offering up to 600 Gbps networking, 120 TB local storage or 3 TB memory. AWS simultaneously raised Trainium4 targets for H2 2027 to 10x FP4 compute, 5x memory bandwidth, 2x memory capacity and 2x power efficiency over Trainium3, while launching EC2 P7-VeraRubin UltraServers (2.5x inference and nearly 2x training over GB300) and plans for two million more Nvidia GPUs."
+   ],
+   "sources": [
+    {
+     "name": "About Amazon (re:Invent)",
+     "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+    },
+    {
+     "name": "Data Center Knowledge",
+     "url": "https://www.datacenterknowledge.com/data-center-chips/aws-fills-ai-chip-gap-with-trainium3sr"
+    },
+    {
+     "name": "TechTarget",
+     "url": "https://www.techtarget.com/news/aws-expands-custom-silicon-offerings-as-agents-gobble-resources/876114/"
+    },
+    {
+     "name": "CRN",
+     "url": "https://www.crn.com/news/cloud/2026/aws-reinvent-ceo-keynote-new-ai-chips-nvidia-gpus-and-trainium4"
+    }
+   ]
+  },
+  {
+   "section": "AI",
+   "headline": "OpenAI reverses Grok Build cutoff in SpaceX deal tied to GPT-6 Astra anti-distillation controls",
+   "standfirst": "Scrapping its planned post-acquisition withdrawal from the rebranded Cursor editor, OpenAI will expand Astra access while enforcing output protections and conversation-bound reasoning safeguards.",
+   "body": [
+    "OpenAI announced on Wednesday that it has signed a new agreement with Elon Musk's SpaceX to keep OpenAI models available inside Grok Build — the coding platform formerly known as Cursor — reversing an August termination notice originally scheduled to take effect on 12 November. Grok Build confirmed continued access to the entire GPT-6 family, including GPT-6.2 Astra and Sol 6.2, alongside third-party models.",
+    "SpaceX acquired Cursor for a reported $60bn in August and rebranded the desktop editor and new terminal companion on 1 December, moving the Agents Window off VS Code internals into separate worker threads for 3x higher responsiveness and switching Slack, GitHub, Linear and Jira triggers from @Cursor to @Build on 7 December. OpenAI had extended access past November's deadline before reaching Wednesday's pact, citing technical progress between both engineering teams.",
+    "Under the deal, expanded Astra access is conditioned on stronger contractual output protections and anti-distillation safeguards targeting unauthorised model extraction. OpenAI binds protected intermediate reasoning in GPT-6.2 Astra and Sol to the originating conversation history so older models cannot inspect it, reporting that adaptive black-box extraction success across six attacker models dropped from 54.0 per cent on GPT-6 Astra to 0.2 per cent on GPT-6.2 Astra."
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/ai/openai-reverses-grok-build-formerly-cursor-access-cutoff-plan-after-new-deal-with-elon-musk-s-spacex-11796271133315.html"
+    },
+    {
+     "name": "Unite.AI",
+     "url": "https://www.unite.ai/openai-reaches-spacex-agreement-to-keep-models-in-grok-build/"
+    },
+    {
+     "name": "Emergent",
+     "url": "https://emergent.sh/news/grok-build-replaces-cursor-spacex-coding"
+    }
+   ]
+  },
+  {
+   "section": "Technology",
+   "headline": "Cloudflare acquires Varlock to replace .env files with committed .env.schema for AI coding agents",
+   "standfirst": "The open-source MIT-licensed toolkit drops its planned hosted service to integrate with Cloudflare Secrets Store while keeping raw credentials hidden from local agent tools.",
+   "body": [
+    "Cloudflare announced on 2 December that it has acquired Varlock, an open-source environment-variable and secrets-management toolkit created by Theo Ephraim, for undisclosed terms. Varlock will remain MIT-licensed and vendor-neutral while dropping plans for a standalone hosted service so its engineering team can build directly into Cloudflare Secrets Store and broader Developer Platform tooling.",
+    "Varlock replaces stale .env.example files and plaintext local .env credentials with a .env.schema file committed to Git, using JSDoc-style decorators such as # @required and declarative function syntax to validate types and load secrets dynamically from external vaults including 1Password or encrypted local files. Coding agents can inspect configuration requirements and schema rules without ever reading raw API keys.",
+    "Cloudflare cited October's LiteLLM supply-chain compromise involving GitHub tokens leaked via Claude Code and July's Grok Build secret-upload incidents as evidence that autonomous agents turn unmanaged .env files into immediate exploit vectors. Following its acquisitions of Astro in January and Vite maker VoidZero in June, Cloudflare aims to establish .env.schema and @env-spec as cross-tool open standards alongside OIDC bot-identity brokering."
+   ],
+   "sources": [
+    {
+     "name": "Cloudflare Blog",
+     "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/"
+    },
+    {
+     "name": "TNW",
+     "url": "https://thenextweb.com/news/cloudflare-varlock-secrets-ai-coding-agents"
+    }
+   ]
+  },
+  {
+   "section": "UK",
+   "headline": "Universal Credit portal returns six days after AI cyber-attack while State Pension and PIP stay offline",
+   "standfirst": "Roughly 8.4 million claimants can access online journals again, though new applicants still require telephone or Jobcentre identity checks as NCSC investigators probe the breach.",
+   "body": [
+    "The Department for Work and Pensions restored its Universal Credit online platform on Wednesday, six days after last Thursday night's deliberate cyber-attack forced major benefits and pensions portals offline. Existing claimants among the 8.4 million people on Universal Credit can once again access their online journals, though officials warned access may remain intermittent during the phased recovery.",
+    "Online services for the State Pension, Personal Independence Payment (PIP) and the Tell Us Once bereavement gateway remain offline without a restoration timetable, and new Universal Credit applicants still cannot verify identity documents online, requiring telephone or in-person Jobcentre checks. The DWP redeployed 1,500 additional staff to helplines — handling over 200,000 calls on Monday — and reiterated that 2.5 million regular daily payments worth £1.3bn continue normally without sanctions for missed online tasks.",
+    "Work and Pensions Secretary Pat McFadden told MPs remaining portals will return only when 'safe and secure to do so'. While ministers stressed there is no evidence yet of customer data theft, AI minister Kanishka Narayan said investigators at the National Cyber Security Centre have not yet determined whether a state actor was behind the AI-enabled attack, triggering a cross-Whitehall cyber review led by DCMS ahead of next week's National Cyber Action Plan."
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack"
+    },
+    {
+     "name": "Pension Policy International",
+     "url": "https://www.pensionpolicyinternational.com/dwp-confirms-universal-credit-online-service-restored-after-cyber-attack/"
+    }
+   ]
+  },
+  {
+   "section": "UK",
+   "headline": "Counter-terror police arrest two in Borehamwood on suspicion of assisting Iranian intelligence",
+   "standfirst": "A 45-year-old man and 28-year-old woman were detained under section 3 of the National Security Act 2023 and remain in custody in London.",
+   "body": [
+    "Counter Terrorism Policing London arrested a 45-year-old man and a 28-year-old woman at an address in Borehamwood, Hertfordshire, on Tuesday 2 December on suspicion of assisting a foreign intelligence service contrary to section 3 of the National Security Act 2023. The Metropolitan Police confirmed on Wednesday afternoon that the foreign state to which the allegations relate is Iran.",
+    "Both suspects were detained under the Act and taken to a London police station, where they remained in custody on Wednesday while officers searched the Borehamwood property alongside Hertfordshire Constabulary and the Eastern Region Specialist Operations Unit. A Counter Terrorism Policing spokesperson said there was no direct or imminent threat to the public.",
+    "Police stated the arrests are not connected to any other recent National Security Act investigations, including September's suspected Iran-linked incident near RAF Fairford, though counter-terror officers have warned of heightened Iranian state-linked activity in Britain."
+   ],
+   "sources": [
+    {
+     "name": "Metropolitan Police",
+     "url": "https://news.met.police.uk/news/two-people-arrested-on-suspicion-of-national-security-act-offences-515694"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "LNG tanker Glasgow struck in Strait of Hormuz as Trump rejects Iran deal and US marks 100-day sanctions",
+   "standfirst": "The 174,000-cubic-metre carrier was hit outbound a day after a crude tanker drone strike, as Washington cited 282 targets hit under Operation Economic Outcast.",
+   "body": [
+    "An unidentified projectile struck the Liberia-flagged 174,000-cubic-metre LNG carrier Glasgow while exiting the Strait of Hormuz on Wednesday, according to UK Maritime Trade Operations Warning 229-26. India's Shipping Minister Sarbananda Sonowal confirmed all crew — including two Indian nationals — were safe, while Equasis records list Abu Dhabi's ADNOC Logistics & Services as manager under bareboat charter from GasLog Partners; the hit followed Tuesday's drone strike on the crude tanker Leader and unverified Iranian claims of four vessels hitting sea mines.",
+    "According to International Maritime Organization figures, 150 maritime security incidents have been confirmed across the Strait of Hormuz and wider region since the war began on 28 February, killing 26 seafarers. Separately on Wednesday, Iranian Armed Forces Chief of Staff Ali Abdollahi threatened to destroy regional oil terminals if Iranian refineries are struck, while Saudi air defences intercepted a Houthi cruise missile over Riyadh, leaving debris on an office tower.",
+    "Despite the maritime escalation, US President Donald Trump said 'We don't think we need an agreement any longer' with Tehran, and Secretary of State Marco Rubio saw no current need for military action given Iran's economic deterioration. Marking 100 days of Operation Economic Outcast, Treasury Secretary Scott Bessent said 282 Iran-linked sanctions targets had halted regime oil trade and driven Iran's currency to a record low."
+   ],
+   "sources": [
+    {
+     "name": "gCaptain",
+     "url": "https://gcaptain.com/lng-carrier-struck-by-projectile-in-strait-of-hormuz/"
+    },
+    {
+     "name": "Xinhua",
+     "url": "https://english.news.cn/europe/20261203/45c4e1b770eb43418847c8c0c30e2995/c.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Bennett rules out Arab Joint List backing as UTJ draft demands stall Eisenkot coalition talks",
+   "standfirst": "Public red lines from B'Yachad and Yashar lawmakers narrowed Gadi Eisenkot's options ahead of Sunday's deadline, handing ultra-Orthodox negotiators steeper leverage on yeshiva exemptions.",
+   "body": [
+    "Former Israeli prime minister Naftali Bennett declared late on Wednesday that his Together (B'Yachad) alliance would not support a 48-seat minority government under Gadi Eisenkot relying on parliamentary backing from the Arab Joint List, saying its lawmakers 'identify with our enemies'. Knesset Speaker Matan Kahana and two fellow Yashar deputies likewise ruled out relying on what they called 'anti-Zionist parties', triggering a backlash from Democrats leader Yair Golan, who urged six Together MKs to break with Bennett.",
+    "With Eisenkot's Change Bloc holding 48 of the 120 Knesset seats against Benjamin Netanyahu's 53-seat camp and 19 Arab-list seats (eight in Mansour Abbas's Ra'am and 11 in the Joint List), the red lines leave United Torah Judaism's seven seats as Eisenkot's main path to a Jewish-majority coalition before Sunday's mandate deadline, extendable by 14 days to 20 December. Yair Lapid ruled out joining any government with Netanyahu and said he expected Eisenkot to form an administration soon.",
+    "However, UTJ negotiators have escalated demands from halting arrests of yeshiva students to retroactively cancelling the criminal status of roughly 100,000 ultra-Orthodox draft evaders and reversing the bloc's repeal of Netanyahu's judicial overhaul to shield exemptions from High Court review. Eisenkot conceded on Wednesday 'it's impossible to solve the draft issue in two weeks', signalling the coalition may swear in on broad principles instead."
+   ],
+   "sources": [
+    {
+     "name": "The Jerusalem Post",
+     "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916932"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/middle-east/israel-s-bennett-says-he-won-t-back-eisenkot-government-that-relies-on-arab-joint-list/4146046"
+    }
+   ]
+  },
+  {
+   "section": "Formula 1",
+   "headline": "McLaren sets Abu Dhabi test split for Norris and Piastri as Cadillac drops Herta and Ferrari rues late upgrade",
+   "standfirst": "Leonardo Fornaroli takes McLaren's rookie car and Audi names Freddie Slater for Tuesday's Yas Marina test, while Haas and Audi enter the finale two points apart behind McLaren's 456-point Red Bull tie.",
+   "body": [
+    "McLaren will split 2027 Pirelli prototype tyre testing equally between Lando Norris and Oscar Piastri during Tuesday 8 December's post-season Yas Marina test, assigning 2025 Formula 2 champion Leonardo Fornaroli a full day in the mandatory rookie car for drivers with fewer than two Grand Prix starts. Audi separately confirmed 18-year-old Briton Freddie Slater — 2026 F3 runner-up and Invicta F2 rookie — for a full day in its R26 after car issues curtailed his Mexico City and São Paulo FP1 outings.",
+    "Cadillac left superlicence-qualified American Colton Herta out of its Abu Dhabi test line-up amid uncertainty over a 2027 reserve deal after retaining Valtteri Bottas, naming Zhou Guanyu for Pirelli duties and 2022 F2 champion Felipe Drugovich in the MAC-26 rookie seat. Elsewhere, Mercedes splits Pirelli running between Kimi Antonelli and George Russell with Fred Vesti in the rookie car, Ferrari shares tyre duties between Lewis Hamilton and Charles Leclerc alongside Dino Beganovic, Red Bull pairs Isack Hadjar with Ayumu Iwasa, and Haas runs Rafael Câmara and Ryo Hirakawa.",
+    "Ahead of Sunday's finale, Ferrari principal Fred Vasseur admitted he may regret bringing a final 2026 upgrade to October's US GP instead of pivoting earlier to 2027, warning next year's aero tweaks to cut downforce 'will impact the car massively'. Alongside McLaren and Red Bull's 456-point P3 tie — where Red Bull leads on countback (four wins to three) — Haas leads Audi by two points for P7, and Russell holds P3 in the Drivers' standings by seven points over Hamilton and eight over Norris."
+   ],
+   "sources": [
+    {
+     "name": "The Race (Test Line-ups)",
+     "url": "https://www.the-race.com/formula-1/abu-dhabi-f1-test-line-up/"
+    },
+    {
+     "name": "Formula1.com (Freddie Slater)",
+     "url": "https://www.formula1.com/en/latest/article/slater-to-drive-for-audi-in-abu-dhabi-post-season-test.vpzPMVWHL9FedzM0uZF9m"
+    },
+    {
+     "name": "Cadillac F1",
+     "url": "https://www.cadillacf1team.com/news/cadillac-formula-1-r-team-confirms-driver-line-up-for-abu-dhabi-post-season-test"
+    },
+    {
+     "name": "The Race (Ferrari)",
+     "url": "https://www.the-race.com/formula-1/ferrari-might-regret-final-2026-f1-upgrade/"
+    },
+    {
+     "name": "Formula1.com (Finale)",
+     "url": "https://www.formula1.com/en/latest/article/whats-still-at-stake-at-the-2026-season-finale-in-abu-dhabi.6p0LSVWZQsxryT7XQfiSyP"
+    }
+   ]
+  }
+ ],
+ "today": [
+  "Thursday 3 December: Nvidia CEO Jensen Huang testifies publicly before the US Senate Banking Committee on export controls; EU Competitiveness Council ministers weigh Ireland's UK car-assembly compromise; Prime Minister Andy Burnham visits Scotland as the SNP delivers the Scottish Budget; NASA's Europa Clipper makes its closest Earth gravity-assist flyby west of Africa at 20:14 UK time.",
+  "Friday 4 – Sunday 6 December: Season-ending Abu Dhabi Grand Prix at Yas Marina — FP1 (09:30 UK) and FP2 (13:00 UK) Friday, FP3 (10:30 UK) and qualifying (14:00 UK) Saturday, and 58-lap race at 13:00 UK time Sunday with McLaren and Red Bull tied on 456 points; Gadi Eisenkot's 28-day Israeli coalition mandate expires Sunday (6 Dec).",
+  "Monday 7 – Tuesday 8 December: Delaware bankruptcy sale hearings open for Character.AI's platform and 21m user chats (7–8 Dec), and Cursor integrations switch from @Cursor to @Build in Grok Build (7 Dec); Formula 1 post-season 2027 Pirelli tyre and young-driver test at Yas Marina (8 Dec).",
+  "Wednesday 9 – Thursday 10 December: UK government due to publish its National Cyber Action Plan (9 Dec); US Senate Banking Committee scheduled to hear BIS Under Secretary Jeffrey Kessler (10 Dec)."
+ ],
+ "briefs": [
+  {
+   "text": "HM Chief Inspector of Prisons Charlie Taylor warned Prime Minister Andy Burnham's summer early-release carve-outs left England and Wales's 126 jails with 86,753 inmates, 2,277 spaces of headroom and more April–June recalls (12,338) than releases (12,278), risking another overcrowding crisis by November 2028.",
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/society/2026/dec/02/prisons-inspector-burnham-early-release-scheme-crisis"
+   }
+  },
+  {
+   "text": "Max Verstappen will make his real-world 24 Hours of Daytona debut on 28–31 January 2027 in IMSA's GTD Pro class, driving Lone Star Racing's No. 03 Verstappen Racing Mercedes-AMG GT3 EVO alongside Jules Gounon and Dani Juncadella.",
+   "source": {
+    "name": "Formula1.com",
+    "url": "https://www.formula1.com/en/latest/article/verstappen-to-race-at-daytona-24-hours-in-2027-aboard-mercedes-gt3.1wEpAl0aqQJ6J6d1y31a7e"
+   }
+  },
+  {
+   "text": "The European Commission unveiled its first EU Fusion Strategy on 2 December, targeting two early-2030s magnetic and inertial confinement pilot facilities, proportionate safety rules before 2030, a 2034 commercial framework and €77m in Euratom funding matched by industry.",
+   "source": {
+    "name": "Anadolu Agency",
+    "url": "https://www.aa.com.tr/en/world/eu-unveils-roadmap-for-1st-commercial-fusion-power-plants/4145861"
+   }
+  },
+  {
+   "text": "NASA's 6,000 kg Europa Clipper spacecraft makes its closest Earth gravity-assist flyby today at 20:14 UK time west of Africa at 3,140–3,450 km altitude, accelerating toward an April 2030 Jupiter arrival while calibrating all nine science instruments alongside the Lunar Reconnaissance Orbiter.",
+   "source": {
+    "name": "NASA JPL",
+    "url": "https://www.jpl.nasa.gov/news/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/"
+   }
+  },
+  {
+   "text": "Commons Business Committee chair Liam Byrne recalled Gordon Brothers EMEA chief Mark Newton-Jones to testify publicly on 20 January over the US firm's stewardship before Poundland collapsed into administration under AlixPartners with around 11,000 jobs at risk.",
+   "source": {
+    "name": "Redhill and Reigate Life",
+    "url": "https://www.redhillandreigatelife.co.uk/news/national/26782810.gordon-brothers-recalled-parliament-face-questions-poundland-crisis/"
+   }
+  }
+ ]
+}
