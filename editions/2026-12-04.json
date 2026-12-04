@@ -1,0 +1,324 @@
+{
+ "date": "2026-12-04",
+ "generatedAt": "2026-12-04T05:09:09Z",
+ "readMinutes": 14,
+ "stories": [
+  {
+   "section": "World",
+   "headline": "Russian strikes hit Kyiv shopping mall and German Embassy as Berlin summons envoy",
+   "standfirst": "A third consecutive day of daytime attacks killed at least four people in the Ukrainian capital, bringing the three-day civilian death toll to at least 33 as Marco Rubio told Nato allies Moscow is not serious about peace.",
+   "body": [
+    "A Russian daytime strike hit the Oasis shopping mall in Kyiv's northern Obolon district on Thursday, killing at least four people and wounding 12 — though independent outlet Meduza put the mall toll at five, including 64-year-old National Operetta worker Hennadiy Turpak — with 23 injured across the capital overall. Across three days of intensified aerial attacks since Tuesday, at least 33 civilians have been killed in Ukraine, including a revised toll of 24 on Wednesday alone.",
+    "Among Wednesday's dead was Oleksandr Melnyk, a double-bassist of 46 years at Kyiv's National Opera, killed in his car after rehearsing Shchedryk as blasts shattered 91 windows in the 1901 landmark and damaged the National Scientific Medical Library and the facade of the German Embassy. Germany's Foreign Ministry summoned Russia's ambassador in Berlin on Thursday; Foreign Minister Johann Wadephul promised a 'proportionate response' while Defence Minister Boris Pistorius addressed Vladimir Putin in Russian to call the strike 'dangerous' and 'provocative'.",
+    "Behind closed doors at Wednesday's Nato ministerial in Brussels, US Secretary of State Marco Rubio told alliance officials Russia is not seriously negotiating peace and urged European states to step up military aid, highlighting divisions with President Donald Trump's public optimism, the Wall Street Journal reported. Separately on Thursday, Russia's Defence Ministry claimed strikes on two weapons-carrying cargo ships southwest of Odesa and accused Britain and France of plotting to destabilise Kaliningrad."
+   ],
+   "sources": [
+    {
+     "name": "Meduza",
+     "url": "https://meduza.io/en/feature/2026/12/04/russia-strikes-kyiv-in-daylight-for-a-third-straight-day-hitting-a-mall-the-national-opera-a-library-and-the-german-embassy"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/4-killed-as-kyiv-mall-takes-a-direct-russian-hit-in-third-straight-day-of-daytime-strikes/article71774170.ece"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/americas/rubio-tells-nato-officials-russia-is-serious-about-ukraine-peace-report/4147227"
+    }
+   ]
+  },
+  {
+   "section": "Technology",
+   "headline": "Nvidia chief Jensen Huang grilled at Senate hearing as panel authorises Lutnick subpoena",
+   "standfirst": "Senators accused the reinstated chief executive of endangering national security over China chip diversion and an affair with a former Megaspeed executive, while CNBC linked A800 GPUs to an Iranian military satellite.",
+   "body": [
+    "Nvidia chief executive Jensen Huang faced nearly four hours of bipartisan grilling before the US Senate Banking Committee on Thursday in his first public testimony since last month's resignation and Trump-backed reinstatement. Chair Tim Scott warned Huang he could join 'the cleanup crew or the cover-up crew', Democrat Ruben Gallego said 'I think you sold out your country', Elizabeth Warren threatened criminal prosecution if his testimony proved false, and Republican Pete Ricketts told Huang he did not believe a single word.",
+    "Huang conceded that computers containing Nvidia chips are smuggled into China while insisting direct customers do not divert hardware. He testified that his affair with former Megaspeed executive Alice Huang ran from late 2024 to early 2026, admitted misleading Nvidia staff in October ('I did not share that I had sex with Alice'), confirmed leaving his phone and laptop unattended with her at least once before surrendering them, said he was 'not sure' whether his security clearance remains active, and defended Nvidia's $25m White House ballroom donation while denying a $1m Mar-a-Lago dinner fee.",
+    "After the session, senators voted by voice to authorise a subpoena compelling Commerce Secretary Howard Lutnick to testify if he skips 17 December — Lutnick later posted he will attend publicly — while House Intelligence chair Rick Crawford requested Huang testify on 9 December. Separately, CNBC reported from Tesari intelligence files and a July 2025 paper that China's Chang Guang Satellite Technology used 16 Nvidia A800 GPUs to train target-recognition AI for its Jilin-1 network, including satellite TEE-01B acquired by Iran's IRGC in September 2024 to monitor US bases in Saudi Arabia and Jordan; Nvidia said it stopped selling the A800 in 2023 under rules then in force."
+   ],
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/03/jensen-huang-nvidia-senate-banking-committee-hearing-megaspeed-china/"
+    },
+    {
+     "name": "Iran International (CNBC)",
+     "url": "https://www.iranintl.com/en/202612030232"
+    }
+   ]
+  },
+  {
+   "section": "AI",
+   "headline": "Nine tech giants back US post-quantum cryptography push as Cloudflare cuts 2029 deadline to 2027",
+   "standfirst": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle urged immediate migration to NIST standards after NSA advisories cited AI-driven cryptanalysis advances.",
+   "body": [
+    "Nine major technology and AI companies — Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle — issued a joint statement backing US government guidance to accelerate migration to NIST Post-Quantum Cryptography (PQC) standards across the internet as soon as possible. The intervention followed a 2 December NSA advisory instructing National Security Systems operators, ahead of 2027 CNSA 2.0 procurement mandates and a 2030 phase-out, to immediately speed up PQC upgrades after frontier AI labs disclosed discoveries affecting 'some cryptography currently in use'.",
+    "Alongside a joint NSA, CISA and White House ONCD note stressing those AI advances pose no immediate, widespread break of deployed encryption, UK NCSC chief technology officer Ollie Whitehouse left Britain's 2031 high-priority migration deadline unchanged, noting Anthropic's 30 November theoretical lattice papers do not threaten standardised ML-KEM or ML-DSA. Former NSA cybersecurity director Rob Joyce echoed that RSA and elliptic-curve cryptography remain unbroken and warned against panic.",
+    "Even so, Cloudflare launched Project Quantum Leap on Thursday, bringing forward its deadline to strip RSA and elliptic-curve dependencies from every product and internal system from 2029 to the end of 2027. Although 73 per cent of human browser traffic on Cloudflare already uses post-quantum TLS encryption, web authentication still relies on classical certificates; Cloudflare will issue free post-quantum Merkle Tree Certificates from early 2027 and require critical vendors to adopt PQC, with chief executive Matthew Prince warning 'this is no longer a drill'."
+   ],
+   "sources": [
+    {
+     "name": "Cloudflare Blog",
+     "url": "https://blog.cloudflare.com/project-quantum-leap/"
+    },
+    {
+     "name": "Anthropic",
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+    },
+    {
+     "name": "CISA",
+     "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+    },
+    {
+     "name": "NCSC",
+     "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research"
+    },
+    {
+     "name": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/"
+    }
+   ]
+  },
+  {
+   "section": "AI",
+   "headline": "Alibaba releases open-weight Qwen4-35B-A3B with hybrid DeltaNet-sparse attention and 1M context",
+   "standfirst": "Licensed under Apache-2.0 with day-zero vLLM, SGLang, llama.cpp and MLX support, the multimodal mixture-of-experts model activates roughly 3.8B parameters alongside 20.5B per-layer n-gram embeddings.",
+   "body": [
+    "Alibaba's Qwen team released Qwen4-35B-A3B on Hugging Face today under an Apache-2.0 licence, marking the first open-weight entry in the Qwen4 family after November's closed 2.4-trillion-parameter Qwen4-Max flagship. Handling native text, image and two-frames-per-second video inputs through a ViT encoder (16x16 patches merged 2x2), the model pairs roughly 35B main parameters — activating 3B to 3.8B per token across eight routed plus one shared expert out of 256 (intermediate dimension 512) — with 20.5B per-layer n-gram embedding (PLE) parameters and a 2B multi-token prediction (MTP) layer, totalling about 56B parameters.",
+    "Its 40-layer decoder repeats ten blocks of three Gated DeltaNet linear-attention layers (32 V and 16 QK heads, head dimension 128) followed by one Qwen Sparse Attention layer (16 query and two KV heads), enabling a native 1,048,576-token context window with flat linear memory overhead. The sparse indexer averages keys across four-token groups and selects up to 512 blocks (2,048 tokens) per query, while four gated 2,048-dimensional residual streams mix outputs across layers and layer-2 PLE lookups pull 16 bigram and trigram rows from a 10m-entry table.",
+    "Checkpoints ship in BF16, mixed-precision FP8 (F8_E4M3), oMLX and GGUF (Q4_K_M, Q6_K, Q8_0) with configurable reasoning_effort (xhigh, high, low, off) and day-zero support across transformers, vLLM, SGLang, llama.cpp and MLX. Using three-token MTP speculative drafting, Hugging Face reported a 22 per cent generation speedup on an Apple Silicon M5 with the Q4 build."
+   ],
+   "sources": [
+    {
+     "name": "Hugging Face Blog",
+     "url": "https://huggingface.co/blog/qwen4"
+    },
+    {
+     "name": "Hugging Face Model Card",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+     "name": "explainx.ai",
+     "url": "https://explainx.ai/blog/qwen4-35b-a3b-fp8-open-weights-apache-1m-context-december-2026"
+    }
+   ]
+  },
+  {
+   "section": "AI",
+   "headline": "Google DeepMind claims Cohen-Lenstra 5-torsion proof using Gemini 4 Cogentic agents",
+   "standfirst": "Posted with mathematician Carlo Pagano as 261 pages of GitHub preprints, the number-theory claim awaits peer review and public release of the underlying Lean 4 verification code.",
+   "body": [
+    "Google DeepMind's Superhuman Reasoning team and mathematician Carlo Pagano (DeepMind and Concordia University) uploaded two unreviewed number-theory preprints dated 2–3 December to the google-deepmind/superhuman GitHub repository. The 191-page lead paper claims a proof that the average size of the 5-torsion subgroup in class groups of imaginary quadratic fields equals 2, matching the 1984 Cohen–Lenstra heuristics on a prime case that has remained open for over four decades.",
+    "A 70-page companion manuscript claims a proof bounding the second moment of 3-torsion in class groups of imaginary quadratic fields, extending via Scholz's reflection theorem to real quadratic fields and implying 3 divides the class number for a positive proportion of both. Both manuscripts were generated by DeepMind's Cogentic multi-agent harness (arXiv:2609.40324) steered by Pagano, with drafting support from Aletheia 2 on an internal Gemini 4 stack under Thang Luong's Discovery Strike effort.",
+    "The repository README states Cogentic formalised the main theorems in Lean 4 using only standard axioms without custom assumptions. However, DeepMind has not yet uploaded the Lean 4 source files, leaving independent mathematicians unable to compile the machine checks or audit the 261 pages of prose arguments ahead of peer review."
+   ],
+   "sources": [
+    {
+     "name": "MLQ.ai",
+     "url": "https://mlq.ai/news/google-deepmind-claims-cohen-lenstra-5-torsion-proof-with-gemini-4/"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/google-deepmind-cohen-lenstra-conjecture-gemini-4/"
+    },
+    {
+     "name": "explainx.ai",
+     "url": "https://explainx.ai/blog/google-deepmind-gemini-4-cohen-lenstra-cogentic-december-2026"
+    }
+   ]
+  },
+  {
+   "section": "UK",
+   "headline": "Burnham revives BBC household levy idea as petition against streaming fee passes one million",
+   "standfirst": "Downing Street is revisiting a universal charge with low-income concessions after plans to charge Netflix and Disney+ viewers triggered a public backlash and a US State Department warning.",
+   "body": [
+    "Prime Minister Andy Burnham has shown renewed interest in replacing the £180 annual BBC TV licence fee with a universal household levy, potentially set lower with concessions for poorer families, after proposals to extend the fee to streaming subscribers sparked fierce opposition. A parliamentary petition opposing any extension to viewers of Netflix, Amazon Prime Video, Disney+, Paramount+, NOWTV, Discovery+ and HBO Max surpassed one million signatures by Thursday, far exceeding the 100,000 threshold for Commons debate.",
+    "Ministers had floated pairing a streaming extension with a £30 licence cut to £150 to calm cabinet unease, though Ampere Analysis calculated a £150 charge without 'perfect enforcement' would have cut 2025–26 BBC revenue by £550m. Meanwhile, the US State Department warned on Thursday that Washington opposes foreign measures that 'discriminate' against American streaming companies.",
+    "Culture Secretary Lisa Nandy is due to publish funding proposals this month ahead of the BBC's royal charter expiring at the end of 2027, as the corporation executes £500m in cuts after active licences fell by 539,000 over a year to 23.3 million. Speaking in Edinburgh, Burnham said the government is in the 'final stages' of deciding and argued the Kremlin would welcome a weakened BBC, while opposition parties accused ministers of chaotic last-minute policy shifts."
+   ],
+   "sources": [
+    {
+     "name": "The Guardian (Household Levy)",
+     "url": "https://www.theguardian.com/media/2026/dec/03/household-levy-back-on-table-in-bbc-funding-talks"
+    },
+    {
+     "name": "The Guardian (£30 Cut)",
+     "url": "https://www.theguardian.com/media/2026/dec/03/bbc-licence-fee-cut-streaming-viewers-pay"
+    },
+    {
+     "name": "Basingstoke Gazette",
+     "url": "https://www.basingstokegazette.co.uk/news/26786131.bbc-tv-licence-petition-surges-past-1-million-amid-backlash/"
+    }
+   ]
+  },
+  {
+   "section": "UK",
+   "headline": "Scottish Budget freezes higher tax thresholds and adds 6% landlord and 400% private jet levies",
+   "standfirst": "Jenny Gilruth's £69bn draft plan drew sharp criticism from the Scottish Fiscal Commission and the IFS, which calculated real public spending will fall 2.5% next year.",
+   "body": [
+    "Scottish Finance Secretary and Deputy First Minister Jenny Gilruth delivered her first draft £69bn Scottish Budget for 2027–28 at Holyrood on Thursday, freezing higher income tax thresholds to raise roughly £1.3bn within £1.4bn of tax measures while introducing a 6 per cent 'Landlord's Tax' on property income. From April 2028, Scotland will also levy a 400 per cent higher duty on private jets than the rest of the UK — up to £5,900 per flight, projected to raise £7.8m — alongside a planned 'Mansion Tax' and large-retailer 'Amazon Tax' business-rates supplement.",
+    "Gilruth allocated over £22.5bn for health and care (£17.4bn for health boards), £15.9bn for local government, £953m for affordable housing, £150m to extend £2 bus fare caps to Aberdeen and Aberdeenshire, and £40 weekly Scottish Child Payments for under-ones from October 2027. Blaming a £650m real-terms Westminster grant cut, she also drew £312m from £743m in crown-estate seabed reserves.",
+    "Independent watchdogs challenged her arithmetic: Scottish Fiscal Commission chair Graeme Roy warned opaque assumptions and £700m in non-workforce savings targets created 'significant risks', the Fraser of Allander Institute cited a 'lack of seriousness', and the IFS calculated total spending actually falls 2.5 per cent next year, with health and social care down 0.3 per cent rather than rising 2.5 per cent. The minority SNP needs opposition support to pass the bill."
+   ],
+   "sources": [
+    {
+     "name": "Scottish Government",
+     "url": "https://www.gov.scot/news/scottish-budget-2027-28/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/politics/2026/dec/03/scotland-budget-freeze-higher-tax-thresholds-private-jets-spending-gap"
+    },
+    {
+     "name": "The Scotsman",
+     "url": "https://www.scotsman.com/news/politics/scottish-budget-recap-tens-of-thousands-more-scots-to-be-dragged-into-higher-rates-of-income-tax-9434852"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/uk/home-news/budget-nhs-scottish-budget-holyrood-b3095835.html"
+    }
+   ]
+  },
+  {
+   "section": "UK",
+   "headline": "UK to ban public-sector and critical-infrastructure ransomware payments",
+   "standfirst": "Hospitals, schools, councils and key infrastructure operators face fines if they pay extortion demands under National Security Bill measures ahead of next week's National Cyber Action Plan.",
+   "body": [
+    "Security Minister Dan Jarvis announced on Thursday that UK public-sector bodies — including hospitals, schools and local councils — and critical national infrastructure providers such as power stations and transport hubs will be barred from paying ransomware or data-only extortion demands, backed by sanctions including fines. Medium and large private-sector businesses will simultaneously face mandatory reporting of ransomware incidents.",
+    "To be legislated through the National Security Bill ahead of next week's National Cyber Action Plan, the package includes £90m to help small and medium-sized enterprises access National Cyber Security Centre defences and incident response, building on £154m announced in the Budget for a £60m agentic-AI Cyber Shield and a Manchester AI Cyber Security Centre of Excellence. The Cabinet Office estimates cyber attacks cost UK organisations nearly £15bn a year and hit 43 per cent of UK businesses in 2025.",
+    "Think tank RUSI noted from an industry workshop that UK victims account for a single-digit share of global ransomware targets, raising questions over deterrence unless allies adopt similar bans. Separately, following the AI-enabled DWP cyber incident, AI minister Kanishka Narayan advised Britons to consider holding two bank accounts across independent IT systems."
+   ],
+   "sources": [
+    {
+     "name": "GOV.UK",
+     "url": "https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/03/uk-ransomware-payments-ban/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Israel's Eisenkot back on track as all six Bennett MPs rebel ahead of Sunday deadline",
+   "standfirst": "B'Yachad lawmakers split from the former prime minister hours after he vetoed relying on the Arab Joint List, pledging to negotiate directly with the mandate-holder to oust Benjamin Netanyahu.",
+   "body": [
+    "Gadi Eisenkot's effort to unseat Israeli Prime Minister Benjamin Netanyahu regained momentum on Thursday when all six Knesset members in former premier Naftali Bennett's B'Yachad faction broke away from their leader to negotiate directly with Eisenkot. Hours earlier on Wednesday night, Bennett had declared he would not join a minority coalition reliant on parliamentary backing from the Arab Joint List.",
+    "In a joint statement, the six rebel deputies declared they 'remain committed and loyal' to voters demanding change and pledged to back any government Eisenkot forms, as ally Yair Lapid said Bennett 'has lost his mind'. Eisenkot subsequently chaired Change Bloc strategy talks without Bennett ahead of Sunday's initial 28-day mandate expiry, which President Isaac Herzog can extend by 14 days.",
+    "Across the 120-seat Knesset, Eisenkot's four-party Change Bloc holds 48 seats against 46 in Netanyahu's immediate camp, 19 across Arab-led factions Ra'am and the Joint List, and seven held by ultra-Orthodox United Torah Judaism (UTJ). Eisenkot can seek a simple-majority confidence vote or pursue an absolute majority with UTJ and Ra'am, though UTJ's Degel Hatorah faction continues pressing for statutory ultra-Orthodox military draft exemptions."
+   ],
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/israels-eisenkot-back-on-track-in-bid-to-oust-netanyahu-after-brief-coalition-snag/article71774302.ece"
+    },
+    {
+     "name": "The Jerusalem Post",
+     "url": "https://www.jpost.com/israel-election-2026/2026-12-03/live-updates-916931"
+    },
+    {
+     "name": "Just Security (Reuters)",
+     "url": "https://www.justsecurity.org/166729/early-edition-december-3-2026/"
+    }
+   ]
+  },
+  {
+   "section": "Formula 1",
+   "headline": "McLaren and Red Bull enter Abu Dhabi deadlocked on 456 points as Lambiase farewell nears",
+   "standfirst": "Lando Norris quipped 'Is he driving it?' over Andrea Stella's verdict on the upgraded MCL40 floor, while Max Verstappen marks his 228th and final race with McLaren-bound engineer Gianpiero Lambiase.",
+   "body": [
+    "McLaren and Red Bull open today's Abu Dhabi Grand Prix weekend tied on 456 points for third in the Constructors' Championship — Red Bull leading on countback, four wins to three — after McLaren banked 91 points over the past three rounds. Entering his final race running car No. 1, Lando Norris called 2026 personally 'probably my best year in F1' despite three wins leaving him fifth in the Drivers' standings on 274 points, one behind Lewis Hamilton and eight behind George Russell. Asked about team principal Andrea Stella's claim that recent floor upgrades made the MCL40 'easier to drive', Norris joked 'Is he driving it?' and cautioned two weekends is too small a sample.",
+    "Yas Marina also marks Max Verstappen's 228th and final race paired with race engineer Gianpiero Lambiase after a ten-year, four-title partnership dating back to Spain 2016. Lambiase leaves Red Bull after Sunday's finale ahead of joining McLaren's executive management alongside Stella as Head of Racing no later than 2028, with Tom Hart taking over Verstappen's pitwall radio.",
+    "Fresh from clinching his maiden title (427 points, 10 wins; Mercedes on 709), Kimi Antonelli downplayed Mercedes' dominant Qatar pace, predicting a tight Yas Marina battle against McLaren and Verstappen while Mercedes evaluates car changes. Separately, Ferrari's Lewis Hamilton disclosed he submitted a formal team-orders plan after Monza following on-track clashes with Charles Leclerc."
+   ],
+   "sources": [
+    {
+     "name": "Formula1.com (Norris)",
+     "url": "https://www.formula1.com/en/latest/article/norris-expecting-exciting-weekend-in-abu-dhabi-as-he-explains-why-2026-feels-like-his-best-year-in-f1.7uzLjo2eDpyDwFd64wJcjn"
+    },
+    {
+     "name": "Formula1.com (Verstappen)",
+     "url": "https://www.formula1.com/en/latest/article/hope-that-we-can-be-more-in-the-fight-verstappen-previews-red-bulls-chances-in-abu-dhabi.4ZF12U7EqCAWXdh7aCESna"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/f1/max-verstappen-gianpiero-lambiase-f1-red-bull-b3096365.html"
+    },
+    {
+     "name": "Pit Debrief",
+     "url": "https://www.pitdebrief.com/post/norris-reflects-on-mclarens-progress-and-his-2026-f1-season-ahead-of-the-abu-dhabi-gp/"
+    },
+    {
+     "name": "SPEEDWEEK",
+     "url": "https://www.speedweek.com/en/a/formula-1/hamilton-ferrari-team-agreements-leclerc-abu-dhabi-2026"
+    },
+    {
+     "name": "Grande Prêmio",
+     "url": "https://grandepremio.com/en/f1/antonelli-plays-down-mercedes-dominance-and-expects-close-fight-in-abu-dhabi/"
+    }
+   ]
+  }
+ ],
+ "today": [
+  "Friday 4 – Sunday 6 December: Season-ending Formula 1 Abu Dhabi Grand Prix at Yas Marina — FP1 (09:30 UK) and FP2 (13:00 UK) today, FP3 (10:30 UK) and qualifying (14:00 UK) Saturday, and 58-lap race at 13:00 UK Sunday with McLaren and Red Bull tied on 456 points; Gadi Eisenkot's 28-day Israeli coalition mandate expires Sunday (6 Dec).",
+  "Monday 7 – Tuesday 8 December: Delaware bankruptcy sale approval hearings open for Character.AI (7–8 Dec); Cursor triggers switch from @Cursor to @Build in Grok Build (7 Dec); Formula 1 post-season 2027 Pirelli tyre and young-driver test at Yas Marina (8 Dec) with Lando Norris, Oscar Piastri and Leonardo Fornaroli driving for McLaren.",
+  "Wednesday 9 – Thursday 10 December: UK government publishes its National Cyber Action Plan (9 Dec); House Intelligence chair Rick Crawford has requested Nvidia CEO Jensen Huang appear before his committee (9 Dec), and US Senate Banking schedules BIS Under Secretary Jeffrey Kessler (10 Dec), ahead of Commerce Secretary Howard Lutnick's 17 December hearing."
+ ],
+ "briefs": [
+  {
+   "text": "Google added a system_input step to the Gemini 4 Interactions API (v1beta preview) on 3 December, letting agents inject mid-conversation instructions and toggle function tools via added_tools and removed_tools while keeping prompt caches intact.",
+   "source": {
+    "name": "Google Blog",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+   }
+  },
+  {
+   "text": "Smirks and Pangs Acquisition LLC won Character.AI's Chapter 11 consumer-platform auction with a bid exceeding $32m ($24.7m cash plus non-cash consideration, excluding all under-18 accounts and data) alongside Disney's $20m IP licence ahead of 7–8 December court hearings.",
+   "source": {
+    "name": "Character.ai",
+    "url": "https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/"
+   }
+  },
+  {
+   "text": "Alpine Linux 3.25.0 was released on 3 December, upgrading to the Linux 7.3 kernel (linux-lts), making PostgreSQL 19 the default while dropping PostgreSQL 16, and updating GRUB to 2.16 and Docker to 29.10.",
+   "source": {
+    "name": "Alpine Linux",
+    "url": "https://wiki.alpinelinux.org/wiki/Release_Notes_for_Alpine_3.25.0"
+   }
+  },
+  {
+   "text": "Danish Prime Minister Mette Frederiksen and French President Emmanuel Macron signed a bilateral Forward Deterrence framework on 3 December to deepen military cooperation complementing Nato's nuclear mission.",
+   "source": {
+    "name": "Statsministeriet",
+    "url": "https://stm.dk/statsministeriet/publikationer/faelleserklaering-om-dansk-fransk-samarbejde-om-nuklear-afskraekkelse/"
+   }
+  },
+  {
+   "text": "Norway's governing Labour party declined to renominate Nobel Peace Prize committee chair Jørgen Watne Frydnes for a customary second term, putting forward theologian Sturla Stålsett for 2027 amid warnings over committee independence.",
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/03/norway-ousts-nobel-peace-prize-head-jrgen-watne-frydnes-handing-donald-trump-politcal-bias-ammunition"
+   }
+  },
+  {
+   "text": "Four people were injured in Riyadh's Olaya district early on 3 December when debris from a Saudi-intercepted Houthi cruise missile hit an office tower near the Faisaliah Tower.",
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/03/four-injured-shrapnel-riyadh-office-tower-saudi-houthi-missile"
+   }
+  }
+ ]
+}
