@@ -1,0 +1,317 @@
+{
+ "date": "2026-12-05",
+ "generatedAt": "2026-12-05T05:08:08Z",
+ "readMinutes": 14,
+ "stories": [
+  {
+   "section": "World",
+   "headline": "Russia summons UK and French envoys over fake Macron–Burnham transcript as London and Paris rebuke Kremlin",
+   "standfirst": "Moscow threatened retaliatory measures over an anonymous Japanese-language post alleging a plot to blockade Kaliningrad and Crimea, which Downing Street and the Élysée dismissed as crude disinformation.",
+   "body": [
+    "Russia summoned the British and French ambassadors in Moscow on Friday, demanding London and Paris confirm or refute a purported transcript of an October telephone call between Prime Minister Andy Burnham and French President Emmanuel Macron and warning of retaliatory actions. Downing Street and the Élysée Palace issued a joint statement calling the summons 'a new low for the Kremlin' and vehemently denying any such call took place.",
+    "British Foreign Secretary Ed Miliband dismissed the document as 'ridiculous nonsense', French Foreign Minister Jean-Noël Barrot said Paris would summon Russia's chargé d'affaires in protest, and the European Commission said the text came straight from the 'Russian propaganda playbook'. No audio has surfaced; the text appeared on 1 December in Japanese with an English translation on Medium under an anonymous account, Well-wisher81, with 16 followers, purporting to show Macron and Burnham plotting to prolong the Ukraine war until 2029 and strip Russia of Kaliningrad and Crimea.",
+    "Pro-war Telegram channels and Russian state agencies RIA Novosti and TASS amplified the post in a coordinated burst before Kremlin spokesperson Dmitry Peskov and Foreign Minister Sergei Lavrov endorsed it. Two sources told independent outlet Meduza the operation originated with the Social Design Agency, a consultancy led by US-, EU- and UK-sanctioned strategist Ilya Gambashidze, intending to 'limit European representatives' participation in the negotiations, or better yet, cut them out altogether' as British, French and German national security advisers met US officials in Washington."
+   ],
+   "sources": [
+    {
+     "name": "GOV.UK",
+     "url": "https://www.gov.uk/government/news/a-joint-statement-from-downing-street-and-the-elysee-palace-4-december-2026"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot"
+    },
+    {
+     "name": "Meduza",
+     "url": "https://meduza.io/en/feature/2026/12/03/meduza-traces-a-fake-macron-burnham-transcript-about-blockading-kaliningrad-to-kremlin-linked-consultants-a-source-says-it-was-meant-to-sideline-europe-in-ukraine-peace-talks"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://aa.com.tr/en/europe/eu-says-alleged-macron-burnham-call-straight-out-of-russian-propaganda-playbook-/4147919"
+    }
+   ]
+  },
+  {
+   "section": "Technology",
+   "headline": "House releases 253-page Jensen Huang transcript as BIS whistleblowers take Nvidia cases to FBI",
+   "standfirst": "Lawmakers logged 260 memory lapses in the Nvidia chief's sworn interview as Senate Banking cleared three China chip-control bills for the FY27 defence package.",
+   "body": [
+    "House Foreign Affairs chair Brian Mast and China Select Committee chair John Moolenaar released the 253-page transcript of Nvidia chief executive Jensen Huang's 11-hour closed-door sworn interview on Friday, noting he replied that he did not recall 138 times and did not know 122 times. Releasing the document, the chairmen cited 'willful blindness' as Huang testified he negotiated a 25 per cent US government fee on H200 China sales directly with Donald Trump after Trump sought 50 per cent and Huang countered with 15 per cent.",
+    "In the transcript, Huang said 'I don't dispute that there is smuggling' and conceded alleged Chinese spy Alice Huang could have accessed his smartphone and laptop holding non-public Nvidia data in Shanghai in 2024; senators now seek the surrendered devices ahead of his 10 December House Intelligence hearing. Trump told reporters Huang 'made a mistake', while CBS News reported Bureau of Industry and Security (BIS) investigators were so frustrated with Commerce Secretary Howard Lutnick and BIS Under Secretary Jeffrey Kessler seeing 50 to 60 Nvidia-linked probes 'macheted down' — including Megaspeed (up to $13bn in servers) and Super Micro ($2.5bn DOJ smuggling charges) — that officers routed leads to the FBI.",
+    "Separately, Senate Banking chair Tim Scott cleared three export-control bills for the fiscal 2027 National Defense Authorization Act: the AI Overwatch Act (congressional review of advanced accelerator licences), the Chip Security Act (mandatory hardware location tracking), and the MATCH Act curbing ASML DUV lithography sales and servicing to China with a 150-day ally-alignment deadline, prompting objections from Brussels and the Netherlands."
+   ],
+   "sources": [
+    {
+     "name": "House Foreign Affairs Committee",
+     "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview"
+    },
+    {
+     "name": "Business Insider",
+     "url": "https://www.businessinsider.com/jensen-huang-full-transcript-congress-testimony-2026-12"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/"
+    },
+    {
+     "name": "explainx.ai",
+     "url": "https://explainx.ai/blog/tim-scott-clears-ai-overwatch-chip-security-match-acts-ndaa-december-2026"
+    }
+   ]
+  },
+  {
+   "section": "AI",
+   "headline": "OpenAI revenue stalls at $50bn after muted GPT-6.2 debut, rattling AI stocks as $3.1bn Zankore loan stalls",
+   "standfirst": "Flat fourth-quarter sales nearly 20 per cent below target spurred global tech declines while lenders balked at Nvidia's capacity backstop for an Indonesian cloud build.",
+   "body": [
+    "OpenAI ended November with roughly $50bn (£38.6bn) in annualised revenue, flat from September and nearly 20 per cent short of its fourth-quarter internal target, following a muted 17 November rollout of GPT-6.2 Astra and Sol. Compounding the stall, OpenAI's Tibo Sottiaux disclosed on 25 November that a launch billing bug had accidentally discounted usage, warning subscribers they would 'reach your limits 40% faster on GPT-6.2 Astra and 25% faster on Sol' once corrected.",
+    "Chief financial officer Sarah Friar highlighted an advertising business extrapolated from Cyber Monday alone to a $3bn annualised run rate, while OpenAI holds over $130bn on its balance sheet and scaled a planned $30bn fundraising back toward $20bn at a reduced $1.25tn target valuation. By contrast, rival Anthropic — which went public last month — stood at an $81bn annualised run rate at end-October including cloud-partner sales.",
+    "The revenue miss triggered Friday tech losses — South Korea's Kospi dropped 5.2 per cent, Japan's Nikkei fell 2.7 per cent, and Nasdaq and S&P 500 futures slid 2.6 per cent and 1.3 per cent — as bitcoin hit a two-year low amid post-quantum warnings and ECB vice-president Boris Vujčić cited US Anthropic curbs to urge European AI sovereignty. Separately, a $3.1bn five-year senior loan (SOFR plus 330 bps, underwritten by Citigroup, ING, Natixis CIB, Qatar National Bank and UOB) for Indonesian AI cloud startup Zankore — backed by Ooredoo (49 per cent), Nokia and Nvidia — stalled past its October close over Nvidia's six-year 100 MW capacity backstop and BIS export-control risk."
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
+    },
+    {
+     "name": "Quartz",
+     "url": "https://qz.com/how-openai-annualized-revenue-grew-in-a-timeline"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/nvidia-backed-zankore-chip-loan-syndication-stalls/"
+    }
+   ]
+  },
+  {
+   "section": "AI",
+   "headline": "PyTorch Foundation ships vLLM Model Runner V2, Safetensors 0.9 CUDA prefetch and Helion Megakernels",
+   "standfirst": "Quarterly milestones across PyTorch 2.15, vLLM, Safetensors, Helion, Ray and DeepSpeed cut 704 GB checkpoint load times to 15 seconds and expanded Rubin and TPU support.",
+   "body": [
+    "The PyTorch Foundation detailed Q3 and Q4 engineering releases on Friday led by PyTorch 2.15, which adds initial NVIDIA Rubin enablement, experimental AMD ROCm wheels and torch.compile gains while maintainers closed more than 3,000 TorchScript backlog issues in a month ahead of 2.16. In serving, vLLM removed 37,000 lines of Model Runner V1 ahead of v0.34, making Model Runner V2 its sole execution engine alongside an opt-in Rust API server, standardised KV cache layouts, libtorch stable ABI migration and tiered CPU/disk KV offloading via Mooncake and LMCache.",
+    "On DeepSeek V4.1 Flash, vLLM boosted AgentX throughput 5.3x under a 150 tokens/s per-user latency budget, reaching 954,000 tokens/s per GPU on a GB300 NVL72 rack with P/D disaggregation and Wide-EP — within 6 per cent of DeepSeek's DeepInfer engine — and 58x higher throughput at 387 tokens/s per user on Vera Rubin NVL72, alongside native Google TPU serving via vLLM TorchTPU. Meanwhile, Safetensors 0.9 release candidates introduce an asynchronous CUDA prefetch API with zero-copy tensor views and tensor-parallel row slicing, cutting cold load of a 704 GB checkpoint across eight GPUs from over an hour on 0.8 to roughly 15 seconds.",
+    "Compiler project Helion added CuTe DSL (Blackwell) and Pallas (TPU) backends outperforming cuDNN FlashAttention 4, FlexAttention and Tokamax alongside a production Megakernel compiler running in SGLang. Ray hardened 10,000-node clusters and debuted gVisor agent sandboxes scaling to 100,000 sandboxes in 20 seconds on GKE, while DeepSpeed added Huawei to its Technical Steering Committee alongside Apple Metal CI and Kunlunxin support."
+   ],
+   "sources": [
+    {
+     "name": "PyTorch Foundation",
+     "url": "https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects/"
+    },
+    {
+     "name": "daily.dev",
+     "url": "https://daily.dev/posts/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects-humzpaehs"
+    }
+   ]
+  },
+  {
+   "section": "AI",
+   "headline": "King Charles and AI labs launch Dumfries House Principles as Whitehall rushes AI updates into 10-year plan",
+   "standfirst": "Ten voluntary guardrails backed by Google DeepMind, OpenAI, Anthropic and Nvidia coincide with a ministerial scramble to bolster sovereign AI funding and bank post-quantum encryption.",
+   "body": [
+    "King Charles III and the Ditchley Foundation unveiled the 10 voluntary, non-binding Dumfries House Principles for artificial intelligence at Buckingham Palace on Friday, warning there is 'little time to lose'. Developed over seven weeks after September's Dumfries House summit with Google DeepMind, OpenAI, Anthropic, Nvidia, Microsoft, Amazon, Salesforce and Arm, the framework declares AI an 'essential engine of human progress' while seeking international red lines on bioweapons, autonomous replication and critical-system attacks.",
+    "The guidelines state that technical power confers no right to govern, mandate functional rather than ceremonial human control over decisions to kill, convict or deny care or liberty, and extend safety commitments to robotics and ecological limits. Google DeepMind chief Demis Hassabis warned the window to get safety science right is getting shorter, while OpenAI for Countries head George Osborne said labs must ensure 'safety sets the pace of progress' and keep humans in control.",
+    "Alongside the reception, UK officials scrambled to inject expanded AI policy and sovereign AI funding — pushed by AI minister Kanishka Narayan — into Prime Minister Andy Burnham's 10-year plan due in two weeks, ahead of Britain's November 2027 Manchester G20 summit where Burnham seeks a global 'Manchester Compact'. The Bank of England also told lenders on Wednesday to speed up migration to post-quantum cryptography, ahead of a central London Pull the Plug anti-AI rally on Saturday."
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/dumfries-house-principles-king-charles-ai"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://aa.com.tr/en/europe/tech-giants-agree-on-10-principles-for-responsible-ai-development-after-meeting-with-king-charles/4148126"
+    }
+   ]
+  },
+  {
+   "section": "UK",
+   "headline": "Parliament passes bill ending ban on Catholic and Jewish prime ministers advising monarch on church posts",
+   "standfirst": "Legislation repealing 19th-century restrictions awaits royal assent within weeks after Andy Burnham refused an aide's advice to renounce his Catholic faith on taking office.",
+   "body": [
+    "The Church Appointments (Repeal of Discriminatory Provision) Bill completed all stages of parliamentary approval this week and awaits royal assent to take effect within weeks. The legislation repeals provisions in the Roman Catholic Relief Act 1829 and the Jews Relief Act 1858 that barred Catholic and Jewish prime ministers from advising the monarch 'directly or indirectly' on senior Church of England appointments, including the Archbishop of Canterbury.",
+    "The measure stems from a previously unreported exchange at Buckingham Palace on 20 July, when a senior aide advised Andy Burnham — Britain's first lifelong Catholic prime minister — that existing law required him to renounce his faith to advise King Charles on church roles. Burnham refused, replying that his mother Eileen would never forgive him and pledging to change what he called an 'antiquated and archaic anomaly', tasking chief whip Anneliese Midgley with drafting the repeal.",
+    "Under the 1829 and 1858 statutes, breaching the restriction carried a high misdemeanour and lifetime disqualification from civil or military office under the Crown; until royal assent, Burnham transferred church-appointment advice to Lord Chancellor Alex Norris. Conservative shadow Cabinet Office minister Mike Wood backed the cross-party bill as ending an 'archaic anomaly and unacceptable discrimination' (Tony Blair converted after leaving office in 2007, while Boris Johnson remained Anglican in English law)."
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/politics/2026/dec/03/andy-burnham-end-ban-catholic-jewish-prime-ministers-advising-monarch-church-of-england-appointments"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/europe/uk-to-end-ban-on-catholic-jewish-prime-ministers-advising-king-on-church-appointments/4147923"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Five killed in conventional munitions blast at Russia's Sarov nuclear weapons research centre",
+   "standfirst": "Rosatom, the IAEA and European radiation networks reported normal background levels after a propellant detonation in a non-nuclear experimental assembly workshop.",
+   "body": [
+    "Five employees were killed in an explosion and fire at the Russian Federal Nuclear Centre — All-Russian Research Institute of Experimental Physics (RFNC-VNIIEF) in the closed city of Sarov, Nizhny Novgorod region, authorities confirmed on Friday. According to a local witness cited by Reuters, the blast occurred around 21:00 local time on Thursday at a manufacturing site nine miles from the town, where two weekend public events were subsequently cancelled.",
+    "An investigative commission attributed the incident to spontaneous detonation of a gunpowder propellant charge during scheduled work inside an experimental assembly section producing conventional ammunition. Facility officials said the section was isolated from the outset and extinguished by internal teams without mobilising town emergency services, while state nuclear corporation Rosatom said the complex continues operating normally.",
+    "Both the International Atomic Energy Agency and Germany's environment ministry — monitoring Russia via the European Union's 5,000-station EURDEP network — reported no indications of radioactivity release, though Berlin called for maximum transparency. Nizhny Novgorod's governor said Ukrainian drones damaged two unnamed industrial sites overnight and Kyiv reported hitting a munitions factory in Dzerzhinsk roughly 150 km north, with neither side linking the strikes to Sarov."
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
+    },
+    {
+     "name": "Ukrainska Pravda",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8066057/"
+    },
+    {
+     "name": "The New Indian Express (AP)",
+     "url": "https://www.newindianexpress.com/world/2026/Dec/04/blast-inside-russias-main-nuclear-research-center-kills-5-with-officials-saying-no-radiation-leak"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Israel's Eisenkot plans Sunday coalition announcement after reaching tentative UTJ draft deal",
+   "standfirst": "Yashar's leader met President Isaac Herzog ahead of his 28-day mandate expiry, targeting a midweek swearing-in if ultra-Orthodox rabbis approve Torah-study exemptions.",
+   "body": [
+    "Israeli Yashar party leader Gadi Eisenkot met President Isaac Herzog on Friday and plans to notify him on Sunday 6 December — when his 28-day coalition mandate expires — that he has formed a government to unseat Benjamin Netanyahu, Israel's Channel 12 reported. Eisenkot said he aims to present as broad an administration as possible next week, targeting a Knesset swearing-in by Wednesday 9 December.",
+    "To assemble numbers across his 67-seat post-October bloc, Eisenkot's negotiators reached a tentative framework with ultra-Orthodox United Torah Judaism (UTJ, seven seats) that would exempt Torah scholars from military conscription without enlistment quotas or deserter arrests — reversing a core campaign pledge — and hand UTJ the Knesset Finance Committee chair with budget veto. Israeli media reported the provisions could be anchored in a proposed 'Basic Law: Those Who Serve the State', though UTJ's spiritual leadership has yet to ratify the draft after rejecting two earlier agreements.",
+    "Eisenkot's push also relies on the six B'Yachad lawmakers who broke from Naftali Bennett to negotiate independently, alongside backing from Arab-majority parties holding 19 seats. Netanyahu called rallies outside the Knesset and intensified attacks on cooperation with Arab MPs, while Eisenkot accused the caretaker premier of 'frantic and unrestrained' harassment of Yashar members' families."
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/middle-east/israel-s-eisenkot-plans-to-announce-new-government-on-sunday-report/4148440"
+    },
+    {
+     "name": "The Jerusalem Post",
+     "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916969"
+    }
+   ]
+  },
+  {
+   "section": "Business",
+   "headline": "ECB chief Christine Lagarde elected World Economic Forum chair ahead of February exit",
+   "standfirst": "Unanimously backed by trustees to succeed interim co-chairs Larry Fink and André Hoffmann in March, she will leave the central bank almost nine months early.",
+   "body": [
+    "The World Economic Forum's board of trustees elected outgoing European Central Bank President Christine Lagarde as its next chair on Friday, making the 70-year-old only the second permanent chair in the Davos organiser's 55-year history. In an internal memo seen by Reuters, Lagarde said she plans to accept subject to approval from the ECB's Ethics Committee and Governing Council.",
+    "Lagarde will step down from the ECB on 7 February 2027 — almost nine months before her term was due to expire on 31 October, with Spain's Pablo Hernández de Cos already chosen as her successor — and assume the WEF chair in the second half of March after January's Davos meeting. She replaces interim co-chairs BlackRock chief executive Larry Fink and Roche vice-chairman André Hoffmann, who took over after founder Klaus Schwab resigned in April 2025 amid a misconduct inquiry that cleared him of material wrongdoing, before the forum's chief executive resigned earlier this year over links to Jeffrey Epstein.",
+    "A WEF trustee since 2008, Lagarde previously chaired law firm Baker McKenzie, served as French trade and finance minister from 2005 to 2011, and led the International Monetary Fund from 2011 to 2019 before steering the ECB."
+   ],
+   "sources": [
+    {
+     "name": "Euronext (Reuters)",
+     "url": "https://live.euronext.com/en/financial-news/christine-lagarde-picked-head-world-economic-forum-host-davos-summit"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/europe/article/3376936/christine-lagarde-elected-next-world-economic-forum-chair"
+    },
+    {
+     "name": "MLQ.ai",
+     "url": "https://mlq.ai/news/christine-lagarde-is-elected-the-next-world-economic-forum-chair/"
+    }
+   ]
+  },
+  {
+   "section": "Formula 1",
+   "headline": "Norris tops Abu Dhabi FP2 for McLaren as Mercedes debuts 'Macarena' rear wing and Stroll reprimanded",
+   "standfirst": "Lando Norris beat Max Verstappen by 0.141s in twilight practice while Oscar Piastri lost a top-three lap to track limits and dodged a crawling Aston Martin onto the grass.",
+   "body": [
+    "McLaren's Lando Norris set the pace in Friday's representative twilight FP2 at Yas Marina with a 1:25.178 on soft tyres, edging Red Bull's Max Verstappen by 0.141s after Verstappen led hotter FP1 in 1:26.381 ahead of Ferrari's Charles Leclerc (+0.254s) and Lewis Hamilton (+0.292s) with rookies Ayumu Iwasa, Fred Vesti, Jak Crawford and Stoffel Vandoorne on track. Mercedes's George Russell was third in FP2 (+0.592s) ahead of Leclerc, Kimi Antonelli and Isack Hadjar, while Oscar Piastri wound up seventh (+0.877s) after losing a top-three soft-tyre lap to Turn 1 track limits.",
+    "On high-fuel FP2 long runs, Verstappen averaged 1:29.510 on softs against Norris's 1:29.802, though Piastri's hard-tyre stint matched Norris's soft-tyre pace as McLaren and Red Bull enter Sunday's finale tied on 456 points for third in the Constructors' Championship (Red Bull ahead 4–3 on wins), and Russell leads Hamilton by seven points and Norris by eight for P3 in the Drivers' table.",
+    "Only three teams logged FIA updates: Mercedes debuted its rotating 'Macarena' rear wing — reprofiling the endplate and removing flap tip winglets to invert the flap in Straight Mode while validating 2027's 20 mm shallower wing — Red Bull raised its front-wing endplate dive-plane, and Audi revised its RS26 front brake duct deflector ahead of a three-point P7 fight with Haas. Stewards handed driving reprimands to Lance Stroll (his second of 2026, after hitting his pit limiter while thumping his wheel following a Turn 1 throttle issue and forcing Piastri onto the grass at Turns 2–3) and Pierre Gasly for impeding Nico Hülkenberg."
+   ],
+   "sources": [
+    {
+     "name": "Formula1.com (FP2)",
+     "url": "https://www.formula1.com/en/latest/article/fp2-norris-beats-verstappen-to-top-spot-in-second-practice-at-abu-dhabi-grand-prix.1gtQ2m62uZSdyDg3i2Hmv1"
+    },
+    {
+     "name": "Formula1.com (FP1)",
+     "url": "https://www.formula1.com/en/latest/article/fp1-verstappen-fastest-in-opening-practice-from-leclerc-and-hamilton-in-abu-dhabi.4LlhjZAZ1bIfIuQZeVTobl"
+    },
+    {
+     "name": "Autosport",
+     "url": "https://www.autosport.com/f1/news/what-we-learned-from-friday-practice-at-the-2026-f1-abu-dhabi-gp/10880527/"
+    },
+    {
+     "name": "The Race",
+     "url": "https://www.the-race.com/formula-1/2026-f1-abu-dhabi-gp-fp2-everything-that-happened/"
+    },
+    {
+     "name": "PlanetF1",
+     "url": "https://www.planetf1.com/news/mercedes-macarena-rear-wing-abu-dhabi-f1-update"
+    },
+    {
+     "name": "Motorsport.com",
+     "url": "https://www.motorsport.com/f1/news/pit-limiter-mishap-caused-lance-strolls-hairy-moment-with-oscar-piastri/10880512/"
+    }
+   ]
+  }
+ ],
+ "today": [
+  "Saturday 5 December: Formula 1 Abu Dhabi Grand Prix FP3 (10:30 UK time) and qualifying (14:00 UK time) at Yas Marina; Pull the Plug anti-AI rally scheduled in central London.",
+  "Sunday 6 December: 58-lap Abu Dhabi Grand Prix at 13:00 UK time with McLaren and Red Bull tied on 456 points; Gadi Eisenkot's 28-day Israeli coalition mandate expires as he plans to notify President Isaac Herzog of a new government.",
+  "Monday 7 – Tuesday 8 December: NASA releases first official images from the Nancy Grace Roman Space Telescope (7 Dec); Delaware Chapter 11 sale hearings open for Character.AI (7–8 Dec); Grok Build switches triggers from @Cursor to @Build (7 Dec); F1 post-season 2027 Pirelli tyre and rookie test at Yas Marina (8 Dec) with Lando Norris, Oscar Piastri and Leonardo Fornaroli.",
+  "Wednesday 9 – Thursday 10 December: UK government due to publish its National Cyber Action Plan alongside expected BBC funding proposals; target Knesset swearing-in for Israel's proposed coalition (9 Dec); Nvidia chief Jensen Huang scheduled before House Intelligence and records-preservation deadline falls due (10 Dec), alongside Senate Banking's hearing with BIS Under Secretary Jeffrey Kessler ahead of Howard Lutnick's 17 December appearance."
+ ],
+ "briefs": [
+  {
+   "text": "Google Research released open-weight MedGemma 2 on Gemma 4 in 26B MoE (4B active, ~58 GB BF16) and E4B (~4–5 GB quantised in LiteRT-LM) variants with native FHIR/SQL EHR querying, sandboxed Python MedCalc execution and grounded guideline citations (+31% on AgentEHR for 26B MoE and +56% on MedCalc-Bench-Verified for E4B).",
+   "source": {
+    "name": "Google Blog",
+    "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+   }
+  },
+  {
+   "text": "Japan's Rapidus is splitting 2nm wafer production into two stages, keeping standard 2nm logic on track for H2 FY2027 (October 2027–March 2028) while pushing high-performance 2nm AI data-centre chips to FY2028 or later (ending March 2029+) to meet rising customer specifications.",
+   "source": {
+    "name": "DIGITIMES",
+    "url": "https://www.digitimes.com/news/a20261203PD231/rapidus-production-chips-2nm-2027.html"
+   }
+  },
+  {
+   "text": "Chinese AI startups StepFun and Infinigence AI suspended Hong Kong IPO plans after China's anti-corruption watchdog opened an investigation into Shanghai party chief Chen Jining on 24 November, triggering CSRC reviews of state-backed tech funds including the $2.2bn Shanghai Future Industries Fund.",
+   "source": {
+    "name": "Lianhe Zaobao",
+    "url": "https://www.zaobao.com.sg/en/news/china/stepfun-and-infinigence-ai-reportedly-suspend-hong-kong-listing-plans-after-chen-jinings-downfall"
+   }
+  },
+  {
+   "text": "Red Hat and Linux maintainers disclosed CVE-2026-139281 (CVSS 9.1), a nearly 21-year-old u8 offset-truncation bug in Netfilter's find_prev_fhdr() IPv6 fragment reassembly allowing unauthenticated remote firewall bypasses (fixed upstream in 5.10.275 through 7.3.6 and 7.4-rc1, with Debian bookworm/trixie and Ubuntu still awaiting packages).",
+   "source": {
+    "name": "CSO Online",
+    "url": "https://www.csoonline.com/article/4256844/linuxs-nearly-21-year-old-netfilter-bug-lets-ipv6-traffic-sneak-past-firewalls.html"
+   }
+  },
+  {
+   "text": "The British Chambers of Commerce upgraded its 2026 UK GDP growth forecast to 1.6% (from 1.0% on AI and cloud services) but warned expansion will fade to 1.1% in 2027 as CPI inflation peaks at 4.7% in Q1 2027 and the Bank of England raises rates once more to 4.25%.",
+   "source": {
+    "name": "British Chambers of Commerce",
+    "url": "https://www.britishchambers.org.uk/news/2026/12/economic-forecast-growth-to-fade-after-stronger-2026/"
+   }
+  },
+  {
+   "text": "BBC Director-General Matt Brittin told Radio 4's Today programme that the broadcaster faces a 'spiral of decline' and 'genuine jeopardy' under the current £180 licence fee ahead of next week's government funding proposals, while rejecting Huw Edwards's offer to repay salary if his archive remained online.",
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/media/2026/dec/04/bbc-jeopardy-without-secure-funding-director-general-licence-fee"
+   }
+  }
+ ]
+}
