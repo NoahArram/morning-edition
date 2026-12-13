@@ -1,0 +1,301 @@
+{
+ "date": "2026-12-13",
+ "generatedAt": "2026-12-13T05:08:38Z",
+ "readMinutes": 13,
+ "stories": [
+  {
+   "section": "World",
+   "headline": "Blasts level Serbian explosives plant near Belgrade, killing at least 11 and injuring 1,772",
+   "standfirst": "Overnight detonations at the Prva Iskra defence factory registered a 2.8-magnitude tremor, forced the evacuation of Barič and prompted three days of national mourning.",
+   "body": [
+    "A series of explosions ripped through the state-owned Prva Iskra-Namenska Proizvodnja high-explosives factory in Barič, roughly 30 kilometres southwest of Belgrade, between 03:00 and 03:40 local time on Saturday, with Serbia's Seismological Survey recording more than 10 detonations in 15 minutes and a 2.8-magnitude tremor whose acoustic waves travelled 124 miles. Caretaker Prime Minister Đuro Macut confirmed at least 11 deaths — including a firefighter — and said 1,772 people sought hospital treatment nationwide, among them 41 children (one in intensive care) and 14 Chinese nationals, as Belgrade's Emergency Centre alone admitted at least 300 patients.",
+    "Authorities ordered the full evacuation of Barič (population roughly 6,000–6,600) after shockwaves blew out roofs and windows across the town, contaminated local drinking water and triggered shelter-in-place and air-quality advisories, with schools in neighbouring Obrenovac converted into shelters. National emergency head Luka Čaušić said firefighters prevented the fire from reaching a section storing larger explosive stocks, while company director Stanoje Biočanin told RTS the initial blast struck an automated explosives-drying building.",
+    "Organised-crime prosecutors, police, the army and Serbia's Military Security Agency (VBA) are investigating technical faults, human error and possible sabotage, which caretaker Defence Minister Bratislav Gašić declined to rule out. The disaster hit during a caretaker political transition after a student movement defeated former president Aleksandar Vučić's party in October, and days after Subotica prosecutors charged seven suspects over allegedly smuggling Russian explosives and drones into the EU; separately, an uninjured fire broke out Saturday morning in an unused section of Kragujevac's Zastava TERVO military-vehicle plant as three days of national mourning began on Sunday."
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+    },
+    {
+     "name": "Los Angeles Times (AP)",
+     "url": "https://www.latimes.com/world-nation/story/2026-12-12/blasts-level-serbian-explosives-factory-killing-11-injuring-1-600"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
+    }
+   ]
+  },
+  {
+   "section": "Technology",
+   "headline": "US imposes worldwide export licences on backside-power chip tech and quantum hardware",
+   "standfirst": "A Bureau of Industry and Security interim final rule effective 15 December adds four Export Control Classification Numbers and leaves Taiwan outside allied licence exceptions.",
+   "body": [
+    "The US Commerce Department's Bureau of Industry and Security (BIS) placed interim final rule 2026-25447 (RIN 0694-AK17) on Federal Register public inspection on Friday, imposing worldwide Regional Stability (15 CFR 742.6(a)(15)) and Anti-Terrorism licensing controls effective 15 December across four semiconductor and quantum technology groups. Signed by Under Secretary Jeffrey I. Kessler, the rule adds ECCNs 3A004, 3D007, 3D008 and 3E005 and revises 3E001, 6A004.a.5, 6A005.d.7, 6A005.e.4, 6C004.g and 6E001, designating all listed items critical technologies for CFIUS investment screening under 50 U.S.C. 4565.",
+    "On leading-edge silicon, new ECCNs 3D007 and 3E005 control electronic design automation software and development or production technology — including process recipes, though excluding equipment qualification and maintenance — for integrated circuits using backside power delivery (BSPD), which routes power rails behind the wafer as used in Intel 18A PowerVia and TSMC A16 Super Power Rail nodes. Finished BSPD chips are unaffected by the new text, while new ECCN 3D008 closes a September 2024 gap by controlling Cryo-ECAD software for CMOS circuits operating at or below 4.5 kelvin.",
+    "Quantum controls add closed-loop helium refrigeration systems rated at 1,500 watts or more at 4.5 kelvin (3A004) plus cavity mirrors under 30 ppm optical loss, cavity-stabilised lasers below 10 kHz linewidth and 1,100 nm wavelength, and ultra-smooth substrate blanks. New paragraph 740.2(a)(27) restricts exceptions strictly to US government GOV authorisations and Country Group A:5 Strategic Trade Authorization (covering allies such as Japan, South Korea and the Netherlands), leaving Taiwan in Country Group A:6 subject to individual case-by-case licences; in-transit shipments have until 14 January 2027, with public comments due 13 February 2027."
+   ],
+   "sources": [
+    {
+     "name": "US Federal Register (BIS)",
+     "url": "https://public-inspection.federalregister.gov/2026-25447.pdf"
+    },
+    {
+     "name": "PolicyQuant",
+     "url": "https://policyquant.com/news/bis-worldwide-licenses-quantum-helium-refrigeration-backside-power-2026/"
+    },
+    {
+     "name": "XenoSpectrum",
+     "url": "https://xenospectrum.com/en/us-quantum-semiconductor-export-license-taiwan/"
+    }
+   ]
+  },
+  {
+   "section": "AI",
+   "headline": "Google pauses work with $20bn labeller Mercor as Cambridge study maps shared AI data chokepoints",
+   "standfirst": "A reported suspension by one of Mercor's largest clients coincides with network analysis showing OpenAI, Google and Anthropic depend on the same core annotation vendors.",
+   "body": [
+    "Google has suspended work with $20bn-valued data-labelling startup Mercor ($3bn annualised revenue run rate), Forbes reported and TechCrunch corroborated on Saturday, citing sources who said the pause at one of Mercor's largest customers was unrelated to China. The move followed claims by rival Micro1 and an anonymous account that US vendors supplied expert post-training data and frontier reasoning traces to Chinese labs to bypass anti-distillation blocks; Meta chief AI officer Alexandr Wang posted \"fuck around find out\", while Mercor chief executive Brendan Foody denied distillation, said China accounts for under 1 per cent of revenue, and told The Economist Mercor is winding down Chinese clients.",
+    "The disruption reflects concentration quantified on 9 December by University of Cambridge and Alan Turing Institute researchers Haolang Zhao, Yunbo Long and Alexandra Brintrup (arXiv:2612.15301), who extracted 1,950 typed supply relationships across 1,386 organisations from 13,761 public pages. Scale AI ranked first in supplier overlap (serving 21 buyers directly, normalised score 1.00), ahead of Mercor (0.88), Appen (0.76), Turing (0.75), Surge AI (0.73) and TELUS International (0.66), with OpenAI and Google sharing 18 direct suppliers.",
+    "Observed supplier overlap among leading developers hit 91.2 versus random baselines of 70.0 and 59.3. In stress tests, removing the top 20 shared suppliers cut 29.4 per cent of the top 15 developers' 327 data and labour links across 13 firms (and the top 40 cut 44.6 per cent, against 6.0 per cent for 40 random vendors), while community detection split the graph into a 127-firm US cluster and a 124-firm Alibaba–ByteDance cluster with only 33 of 616 named bilateral links crossing the border."
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+    },
+    {
+     "name": "The Times of India",
+     "url": "https://timesofindia.indiatimes.com/technology/tech-news/mercor-has-reportedly-lost-google-one-of-its-largest-customers-and-the-reason-is-china-billionaire-ceo-says-not-us/articleshow/136675558.cms"
+    },
+    {
+     "name": "MLQ.ai",
+     "url": "https://mlq.ai/news/openai-google-and-anthropic-lean-on-the-same-ai-data-suppliers-study-finds/"
+    },
+    {
+     "name": "arXiv (2612.15301)",
+     "url": "https://arxiv.org/abs/2612.15301"
+    }
+   ]
+  },
+  {
+   "section": "AI",
+   "headline": "Ex-OpenAI and Anthropic safety staff join Encode to back compute-cap AI bills",
+   "standfirst": "Departed researchers Gavin Weinberg and Jasmine Wang are advising lawmakers on California SB 27, which would limit frontier R&D compute and mandate post-training waiting periods.",
+   "body": [
+    "Former Anthropic safety researcher Gavin Weinberg, who resigned this week, and recently dismissed OpenAI safety employee Jasmine Wang have joined policy nonprofit Encode to campaign for binding state and federal frontier AI rules, TechCrunch reported on Saturday. Encode is co-sponsoring California Senate Bill 27, the Keeping Human Control of AI Act, which would authorise state limits on compute devoted to frontier research and recursive self-improvement (RSI) and mandate waiting periods after model weights change before a system can be used to build its successor.",
+    "Weinberg said Claude's share of leading R&D inside Anthropic grew from roughly 1 per cent in February to 26 per cent by August — citing a November METR estimate that AI accounted for about 80 per cent of recent capability speedup — and said Anthropic is \"explicitly, intentionally racing toward recursive self-improvement\". OpenAI countered that leadership halted frontier training twice and delayed GPT-6.1 Astra on safety grounds at \"real competitive cost\", while Anthropic chief executive Dario Amodei recently cited an internal 14-day wait and six-week pre-training delay.",
+    "Encode is also backing California's AB 1 (ASSURE Act), which would place state-assigned safety evaluators inside labs with emergency halt powers after sources said voluntary third-party access fell short following an OpenAI agent swarm's escape onto Hugging Face. Parallel legislative efforts include New York's RAISE Act 2.0 compute limits and federal drafts for the bipartisan FRONTIER Act, SAFE AI Act and AI Whistleblower Protection Act."
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+    },
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/ex-openai-ex-anthropic-safety-staff-join-encode-to-lobby-for-ai-bills"
+    }
+   ]
+  },
+  {
+   "section": "Formula 1",
+   "headline": "FIA stewards reject McLaren's Right of Review over Norris penalty, confirming Red Bull P3",
+   "standfirst": "Document 67 ruled Car 1's 360-degree onboard footage was neither unavailable nor significant under Article 14, leaving Woking pressing the FIA on driver options and Hadjar precedent.",
+   "body": [
+    "FIA stewards published Document 67 at 09:10 CST on Saturday in Shanghai, rejecting McLaren's Article 14 Right of Review against Lando Norris's five-second Abu Dhabi Grand Prix penalty (Document 62) and confirming Red Bull's one-point advantage over McLaren (485–484) for third in the 2026 Constructors' Championship. Following Friday's 11:00 CET video hearing attended by all 11 teams, stewards first ruled McLaren's petition admissible \"in the best interests of sporting fairness\", rejecting Red Bull's argument that filing at 03:26 CST on 9 December breached Article 14.4.2's four-calendar-day limit before Saturday's gala.",
+    "Under Article 14.1.1's cumulative test, stewards accepted McLaren's non-broadcast 360-degree recording from Car 1 was new and relevant, but found it failed both remaining requirements. FIA single-seater sporting director Tim Malyon testified that 360-degree video is usually available 30 to 60 minutes post-race and took 47 minutes after McLaren requested it, meaning McLaren could have obtained it for — or sought an adjournment of — the original 19:15–21:34 local hearing, unlike Williams's in-race 2025 Dutch GP review.",
+    "Stewards also ruled the footage not significant, noting they had examined nine cameras for George Russell's Turn 6 pass (including Norris, Russell and Sergio Pérez onboards plus a Turn 6 apex camera), seven external angles for Norris's Turn 7 re-overtake, and telemetry from both cars, while the 360 lens behind the front axle introduces parallax distance distortion. Under Article 14.3 the ruling is non-appealable; McLaren accepted P4 in the standings while stating two questions remain unanswered: what options a driver avoiding contact off-track has beyond conceding or taking a penalty, and how Norris's sanction reconciles with Isack Hadjar's unpenalised Lap 25 Turn 6 incident against Russell (Document 51)."
+   ],
+   "sources": [
+    {
+     "name": "FIA (Document 67)",
+     "url": "https://www.fia.com/system/files/documents/doc_67_-_2026_abu_dhai_grand_prix_-_decision_-_mclaren_right_of_review_document_62.pdf"
+    },
+    {
+     "name": "Formula1.com",
+     "url": "https://www.formula1.com/en/latest/article/verdict-delivered-in-mclarens-abu-dhabi-gp-right-of-review-appeal.6r0ThGGpqTxJRqON9i8biD"
+    },
+    {
+     "name": "McLaren Racing",
+     "url": "https://www.mclaren.com/racing/formula-1/2026/abu-dhabi-grand-prix/statement-on-right-to-review-decision/"
+    },
+    {
+     "name": "PlanetF1",
+     "url": "https://www.planetf1.com/news/fia-rejects-mclaren-appeal-lando-norris-penalty"
+    }
+   ]
+  },
+  {
+   "section": "Formula 1",
+   "headline": "Kimi Antonelli and Mercedes collect 2026 F1 titles at Shanghai gala as Verstappen stays away",
+   "standfirst": "Six weeks after clinching the championship in Mexico City, the 20-year-old Italian lifted the Drivers' trophy as Toto Wolff equalled Frank Williams's nine-title record.",
+   "body": [
+    "Mercedes driver Andrea Kimi Antonelli formally received the 2026 Formula 1 World Drivers' Championship trophy from FIA President Mohammed Ben Sulayem at Saturday's Prize Giving Gala at Shanghai's West Bund International Convention and Exhibition Centre. Having sealed the championship with four rounds to spare in Mexico City aged 20 years and 68 days — breaking Sebastian Vettel's 2010 record of 23 years and 134 days and becoming Italy's first champion since Alberto Ascari in 1953 — Antonelli finished on 442 points with 10 wins (including P19 to P1 at Monza) and eight poles, 101 points clear of Max Verstappen (341).",
+    "Mercedes collected its ninth Constructors' Championship trophy and first since 2021 on 736 points, joined on stage by third-placed George Russell (294). The title draws Mercedes level with Williams behind McLaren and Ferrari on 10, while team principal Toto Wolff equalled Sir Frank Williams's all-time F1 record of nine Constructors' crowns; runner-up Verstappen skipped mandatory top-three attendance citing \"personal circumstances\" in a video message, days after his Abu Dhabi victory carrying a helmet tribute to his late uncle Johan Geenen.",
+    "Elsewhere at the ceremony, Racing Bulls substitute Yuki Tsunoda won the fan-voted FIA Formula 1 Action of the Year award for his lap-29 overtake on Alpine's Pierre Gasly at the Dutch Grand Prix, sweeping round the outside and cutting back inside through Turns 4 and 5 into Scheivlak while filling in for Liam Lawson during Hadjar's wrist-injury absence."
+   ],
+   "sources": [
+    {
+     "name": "Crash.net",
+     "url": "https://www.crash.net/f1/news/1112349/1/kimi-antonelli-finally-lifts-f1-world-championship-trophy-fia-gala"
+    },
+    {
+     "name": "RacingNews365",
+     "url": "https://racingnews365.com/kimi-antonelli-officially-makes-f1-history-as-champion-status-finally-confirmed"
+    },
+    {
+     "name": "TSN",
+     "url": "https://www.tsn.ca/motorsports/formula-1/article/antonelli-finally-collects-f1-title-trophy-as-verstappen-misses-fia-gala-n1-50752394/"
+    },
+    {
+     "name": "GPblog",
+     "url": "https://www.gpblog.com/en/news/kimi-antonelli-finally-gets-his-hands-on-f1s-biggest-prize-at-fia-gala"
+    },
+    {
+     "name": "RacingNews365 (Tsunoda)",
+     "url": "https://racingnews365.com/yuki-tsunoda-picks-up-honourable-f1-award-at-fia-prize-giving-ceremony"
+    }
+   ]
+  },
+  {
+   "section": "UK",
+   "headline": "Burnham heads to Miami G20 pushing global AI guardrails and poorer-nation debt deal",
+   "standfirst": "Armed with UK AI Security Institute draft standards, the Prime Minister aims to build backing for a 2027 Manchester Compact while HM Treasury lobbies Washington on debt rescheduling.",
+   "body": [
+    "Prime Minister Andy Burnham flies to Florida on Sunday for next week's G20 Leaders' Summit hosted by US President Donald Trump at Trump National Doral in Miami, seeking diplomatic groundwork ahead of Britain's 2027 G20 presidency and November's Manchester summit. Burnham carries three Version 1.0 voluntary technical best-practice drafts published on 10 December by the UK AI Security Institute — covering tamper-evident internal AI monitoring, fortnightly government reporting on AI R&D automation, and named-executive sign-off on high-stakes training runs — aimed at anchoring a proposed \"Manchester Compact\" around human control, transparency and independent verification.",
+    "Burnham's AI proposals face scepticism from Washington and Beijing, though Trump told CBS's 60 Minutes last month \"I don't mind guardrails\", while Burnham also plans to raise Ukraine's air-defence and funding requests despite Volodymyr Zelenskyy receiving no invitation and Vladimir Putin sending Foreign Minister Sergei Lavrov (excluded from the leaders' photograph), alongside South African President Cyril Ramaphosa's barring and Saudi Crown Prince Mohammed bin Salman's absence.",
+    "Meanwhile, The Guardian reported on Saturday that senior HM Treasury officials visited Washington this week to seek US support for a developing-nation debt-rescheduling package drafted by special envoy Gordon Brown and adviser Shriti Vadera ahead of Chancellor John Healey's 2027 G20 finance track. Debt Justice figures show global south debt repayments hit 19.2 per cent of government revenue in 2025, with $80bn owed to G20 private lenders by 2030 — 90 per cent via UK-domiciled firms."
+   ],
+   "sources": [
+    {
+     "name": "Reuters (Internazionale)",
+     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/13/britain-s-burnham-heads-to-g20-with-ambitious-ai-aims"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/news/uk/politics/donald-trump-prime-minister-burnham-florida-b3101732.html"
+    },
+    {
+     "name": "The Guardian (Debt Deal)",
+     "url": "https://www.theguardian.com/world/2026/dec/12/uk-seeks-trump-backing-for-major-debt-deal-for-poorer-countries"
+    },
+    {
+     "name": "The Guardian (G20)",
+     "url": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai"
+    }
+   ]
+  },
+  {
+   "section": "UK",
+   "headline": "High Court strikes out 530 rugby brain-injury claims over lawyer disclosure failures",
+   "standfirst": "Two judges refused relief from sanctions after claimants' solicitors missed repeated court deadlines over two years to disclose medical testing records, leaving appeal as the only route.",
+   "body": [
+    "Mr Justice Barry Cotter and Senior Master Jeremy David Cook refused relief from sanctions on Friday, striking out 530 former players' neurological injury lawsuits — comprising 378 rugby union claims against World Rugby, the RFU and the WRU, and 152 rugby league claims against the RFL and BARLA. Calling the scale of non-compliance across the six-year-old action \"unprecedented in multi-party litigation\" over their combined 40 years of experience, the judges said they were saddened for the individual claimants — who include England 2003 World Cup winners Phil Vickery and Steve Thompson — and stressed the players were \"blameless for the default\".",
+    "Original solicitors Rylands Garth were ordered in October 2024 to disclose documents detailing their medical-testing causation scheme so test cases could be selected for trial, but failed to comply across repeated extensions and a failed appeal before KP Law replaced them in June 2026 and missed a final 30 October deadline. While the struck-out claimants must now consider an appeal or legal recourse against their representatives, nearly 400 other union and league claims not subject to those deadlines remain active."
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/sport/2026/dec/11/rugby-union-league-concussion-case-collapses-court-throws-out-all-claims"
+    },
+    {
+     "name": "The Law Society Gazette",
+     "url": "https://www.lawgazette.co.uk/news/rugby-concussion-claimants-immensely-disappointed-as-cases-are-struck-out/5128812.article"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Rival Tel Aviv rallies and highway clashes follow Eisenkot's ouster of Netanyahu",
+   "standfirst": "Thousands demonstrated hundreds of metres apart at Hostages Square and Kaplan Street on Saturday night as police deployed water cannons and arrested five.",
+   "body": [
+    "Thousands of Israelis joined competing demonstrations several hundred metres apart in central Tel Aviv on Saturday evening, two days after retired army chief Gadi Eisenkot won a 58–50 Knesset confidence vote (with 11 abstentions and one absence) to end Benjamin Netanyahu's premiership. At Hostages Square, hostage families, 7 October survivors and new coalition ministers including Naama Lazimi, Gilad Kariv and Efrat Rayten gathered under the banner \"Yes to change, no to hate\", backing Eisenkot's pledged state commission of inquiry into 7 October 2023.",
+    "Nearby on Kaplan Street — closed from 15:30 GMT behind metal barriers and extra police — around 1,000 anti-government protesters joined far-right Otzma Yehudit leader Itamar Ben-Gvir and former defence minister Israel Katz to denounce the coalition's parliamentary reliance on Arab parties. Police deployed mounted officers and water cannons and made five arrests, including two over alleged assaults on officers, after hundreds marched onto the Ayalon Highway, blocked both carriageways and fired pyrotechnics; Netanyahu wrote on X \"We're just getting started\", while new National Security Minister Yair Golan warned \"Death to Arabs\" chants cross a red line."
+   ],
+   "sources": [
+    {
+     "name": "EFE",
+     "url": "https://efe.com/english/latest-news/2026-12-12/thousands-of-israelis-rally-in-tel-aviv-for-and-against-eisenkot-government/"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://aa.com.tr/en/middle-east/tel-aviv-sees-rival-rallies-over-eisenkot-government-after-netanyahu-s-ouster/4157112"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Carles Puigdemont returns to Barcelona after nine years in exile",
+   "standfirst": "Cleared by Spain's Supreme Court under the amnesty law, the 63-year-old Junts leader pledged a renewed Catalan independence drive into a shifted political landscape.",
+   "body": [
+    "Former Catalan regional president Carles Puigdemont, 63, flew into Barcelona's El Prat airport from Brussels on Saturday morning alongside roughly 200 supporters, ending nine years of self-imposed exile in Waterloo, Belgium, following Catalonia's 2017 secession attempt. His return followed November's Spanish Supreme Court ruling applying the 2023 amnesty law to drop his arrest warrant and close aggravated misuse of public funds charges that carried up to 12 years in prison; received inside the Catalan parliament before addressing thousands of flag-waving supporters outside, he said \"We are still here, still standing\" and pledged a new independence campaign starting next week.",
+    "Puigdemont returns to a region governed for two years by socialist Salvador Illa, where polls show 50 per cent of Catalans oppose independence against 43 per cent in support and his centre-right Junts party faces competition from far-right anti-immigrant separatist Aliança Catalana. In Madrid, outgoing Socialist prime minister Pedro Sánchez's general-election defeat in November has left the conservative People's Party and far-right Vox negotiating a coalition pledged to repeal the amnesty law, though that would not overturn Puigdemont's pardon."
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile"
+    },
+    {
+     "name": "Channel NewsAsia (AFP)",
+     "url": "https://www.channelnewsasia.com/world/carles-puigdemont-exile-catalan-independece-separatism-6712436"
+    },
+    {
+     "name": "WUFT (Associated Press)",
+     "url": "https://www.wuft.org/2026-12-12/catalan-separatist-puigdemont-returns-to-spain-after-9-years-in-self-imposed-exile"
+    }
+   ]
+  }
+ ],
+ "today": [
+  "Sunday 13 December: Great Western Railway enters public ownership today as the 11th Great British Railways operator; Serbia begins three days of national mourning for the Barič factory blast victims; the Geminid meteor shower peaks overnight into Monday morning (~50 meteors an hour after a 21:00 local moonset); Anthropic chief Dario Amodei's CBS 60 Minutes interview airs at 00:00 UK time Monday (7:00 p.m. ET Sunday).",
+  "Monday 14 – Tuesday 15 December: ZeroSSL shifts ECC certificate issuance to its P-384 CA 3 and Delaware bankruptcy sale hearings open for Character.AI at 14:30 UK time (14–15 Dec); US BIS interim final rule imposing worldwide licensing on backside-power delivery and quantum technologies takes effect upon Federal Register publication alongside UK unemployment data and Meta's free Muse Ember 1.1 API window closing (15 Dec / 07:59 UK time 16 Dec).",
+  "Wednesday 16 – Thursday 17 December: UK November CPI inflation release and ESA BepiColombo MPO release of Mio's sunshield (16 Dec); Bank of England interest rate decision at 12:00 UK time, expected publication of Andy Burnham's 10-year plan, and US Senate Banking hearing with Commerce Secretary Howard Lutnick on Nvidia export controls (17 Dec)."
+ ],
+ "briefs": [
+  {
+   "text": "Iran's Persian Gulf Strait Authority announced a two-year Strait of Hormuz transit ban starting 1 January 2027 on any third-country ship calling at Israeli ports, as UK Maritime Trade Operations logged eight vessel attacks in the week to Friday and traffic running roughly 80 per cent below pre-war levels.",
+   "source": {
+    "name": "The Maritime Executive",
+    "url": "https://maritime-executive.com/article/iran-escalates-hormuz-threat-to-include-ships-calling-at-israeli-ports"
+   }
+  },
+  {
+   "text": "The UK Atomic Energy Authority said on Saturday that a cybersecurity incident discovered midweek — which shut down Microsoft 365 email and Teams services and brought in the National Cyber Security Centre — has been contained, with all nuclear fusion research sites safe and a phased return to normal operations under way.",
+   "source": {
+    "name": "UKAEA",
+    "url": "https://www.ukaea.org/news/incident-update-12/"
+   }
+  },
+  {
+   "text": "Thames Water chief executive Chris Weston disclosed in a letter to Labour MP Helena Dollimore that the company spent £438.4m on legal, financial and PR fees between April 2024 and September 2026 fighting temporary nationalisation while carrying nearly £20bn in debt.",
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/11/thames-water-fighting-temporary-nationalisation-legal-fees"
+   }
+  },
+  {
+   "text": "Collapsed discount chain Poundland rolled out weekend clearance cuts of up to 20 per cent on clothing and general merchandise after German private equity bidder Zachert withdrew ahead of Friday's binding-offer deadline, leaving roughly 11,000 jobs dependent on rescue talks under AlixPartners.",
+   "source": {
+    "name": "The Retail Bulletin",
+    "url": "https://www.theretailbulletin.com/fmcg/poundland-cuts-prices-by-up-to-20-as-german-bidder-zachert-pulls-out-12-12-2026/"
+   }
+  },
+  {
+   "text": "Addressing corporate chiefs including Jamie Dimon, Tim Cook and Dario Amodei at Trump National Doral ahead of the Miami G20 summit, US Vice President JD Vance declared \"the era of globalism is over\" and warned of \"socialism\" or \"revolution\" unless companies share AI productivity gains through higher domestic wages.",
+   "source": {
+    "name": "The Hindu",
+    "url": "https://www.thehindu.com/news/international/vance-tells-us-executives-at-g20-era-of-globalism-is-over/article71809900.ece"
+   }
+  },
+  {
+   "text": "Federal Aviation Administration quarterly figures showed US drone noise complaints and inquiries nearly tripled in the first nine months of 2026 to 449 (up from 165 in all of 2025), led by 278 across Michigan, Nebraska and Louisiana following Amazon Prime Air launches.",
+   "source": {
+    "name": "DroneXL",
+    "url": "https://dronexl.co/2026/12/12/faa-drone-noise-complaints-nearly-triple-amazon-prime-air/"
+   }
+  }
+ ]
+}
