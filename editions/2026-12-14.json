@@ -1,0 +1,297 @@
+{
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T05:09:10Z",
+ "readMinutes": 14,
+ "stories": [
+  {
+   "section": "World",
+   "headline": "G20 leaders open Miami summit as middle powers press AI chiefs and Putin joins by video",
+   "standfirst": "Talks at Donald Trump's Doral resort pair a fragile US-China trade truce extension and Russia's exclusion of Ukraine with pressure on OpenAI, Anthropic and Google over AI-driven cyberattacks.",
+   "body": [
+    "Leaders from around 35 nations convene on Monday at US President Donald Trump's Doral resort in Miami for the 21st G20 Leaders' Summit, followed by a leaders' dinner at his Mar-a-Lago club in Palm Beach. Ahead of formal sessions on deregulation, growth and energy, middle-power leaders from Australia, Canada, Germany and Mexico met OpenAI chief Sam Altman, Anthropic chief Dario Amodei and Google chief Sundar Pichai on Sunday, with Australian Prime Minister Anthony Albanese — following at least 20 cyberattacks on major firms and a government agency in a week — demanding AI companies be \"a solution, not an accelerant\".",
+    "Canadian Prime Minister Mark Carney reiterated his proposal for an international AI technology stability board modelled on the Financial Stability Board, while Prime Minister Andy Burnham, whose government assumes the 2027 G20 presidency at the summit's close, met Indian Prime Minister Narendra Modi on Sunday to discuss their new free trade agreement. Downing Street said Burnham will seek backing for human oversight of frontier AI despite US opposition, and Burnham pledged to remain in the chamber and challenge Vladimir Putin over Russia's invasion of Ukraine if the Russian president dials in.",
+    "Putin is participating via video link while Foreign Minister Sergei Lavrov leads Moscow's delegation in person, whereas Ukrainian President Volodymyr Zelenskyy was not invited; Trump said on Saturday \"Russia's a member of the G20, Zelenskyy's not\" after a tense call with Zelenskyy over a US-brokered holiday ceasefire. Trump also barred South Africa, while Saudi Crown Prince Mohammed bin Salman pulled out amid escalating Houthi missile strikes; bilateral meetings include a Tuesday night Trump-Xi Jinping dinner aimed at extending the US-China trade truce expiring on 10 January — covering rare earths and US soybean purchases — alongside prospective tariff-cap pacts with India (17 per cent) and Vietnam (20 per cent)."
+   ],
+   "sources": [
+    {
+     "name": "The Guardian (AI & G20)",
+     "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks"
+    },
+    {
+     "name": "The Guardian (Summit)",
+     "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump"
+    },
+    {
+     "name": "Channel NewsAsia (Reuters)",
+     "url": "https://www.channelnewsasia.com/world/g20-summit-week-what-expect-trump-xi-tariffs-6712961"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/us/2026/12/13/trumps-g20-summit-to-focus-on-pageantry-china-ties-and-iran/"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/pm-modi-meets-his-uk-counterpart-burnham-in-miami-ahead-of-g20-meeting/article71812621.ece"
+    }
+   ]
+  },
+  {
+   "section": "World",
+   "headline": "Earthquake kills at least 39 in north-west China as snow and sub-zero cold hamper rescues",
+   "standfirst": "The shallow morning tremor in Gansu's Huining County collapsed rural homes, injured around 90 people and left 41 trapped beneath rubble.",
+   "body": [
+    "At least 39 people were killed and 88 to 90 injured when a shallow earthquake struck north-western China at 05:13 local time on Monday, collapsing rural houses in mountainous villages and blocking roads with landslides. China's Earthquake Networks Center recorded the tremor at magnitude 5.8 and a depth of 10 kilometres near Laojun village in Huining County, Baiyin City (35.79 degrees north, 105.38 degrees east), while the US Geological Survey measured it at magnitude 5.4.",
+    "By 10:00 local time, authorities confirmed 37 deaths in Gansu province and two deaths plus one injury in Xiji County in the neighbouring Ningxia Hui autonomous region, with state broadcaster CCTV reporting 41 people still trapped beneath collapsed buildings. Landslides cut sections of the X333 county road leading into the epicentre zone, where midday temperatures sat around minus 3 degrees Celsius amid snowfall.",
+    "Gansu activated a Level III emergency response, dispatching more than 900 firefighters and rescuers, 202 vehicles, 26 search dogs and 42 ambulance teams with 126 medical staff alongside more than 27,000 relief items, while Beijing sent Vice Premier Liu Guozhong to oversee operations and 14,000 tents, stoves and warm shelters. From Miami, President Xi Jinping ordered all-out rescue efforts and instructed officials to ensure survivors are \"kept warm in the cold weather\"."
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/"
+    },
+    {
+     "name": "China Daily",
+     "url": "https://www.chinadaily.com.cn/china/special_coverage/6b1f6d81e4b03ebf851a214e"
+    }
+   ]
+  },
+  {
+   "section": "AI",
+   "headline": "Amodei calls frontier AI 'growing a plant' on 60 Minutes while denying models are unreleasable",
+   "standfirst": "Speaking 24 hours before Anthropic's Model 7 risk disclosures, the chief executive rejected a 10 per cent extinction estimate and urged a government-enforced speed limit on recursive self-improvement.",
+   "body": [
+    "Anthropic chief executive Dario Amodei told CBS's 60 Minutes on Sunday night that developers do not understand the internals of self-organising neural networks, saying frontier AI is \"more like growing a plant than it is like designing a bridge\". Filmed at Anthropic's San Francisco headquarters last Wednesday — a day before the newly public company disclosed its internal Model 7 had crossed its Automated R&D threshold and delayed next frontier pretraining by six weeks to January 2027 — Amodei criticised chip and consumer-software executives including Nvidia's Jensen Huang and Meta's Mark Zuckerberg for treating alignment like an ordinary software bug.",
+    "Asked whether Anthropic had built any model too dangerous or unpredictable to release, Amodei replied \"No\", even though Thursday's alignment update stated current mitigations cannot reliably detect or block a rogue Model 7 internal deployment. Pressed on Alignment Science Lead Evan Hubinger's estimate of a greater than 10 per cent chance AI could kill humanity within a decade, Amodei said his own estimate is \"much lower than that\" and rejected single-probability framing in favour of keeping catastrophic risk near zero at every sequential development step.",
+    "Amodei backed a government-enforced circuit-breaker to slow recursive self-improvement to a human pace, noting AI's speedup of Anthropic's own model development had grown from roughly 5 per cent two years ago to 20–30 per cent recently, while rejecting an outright ban on AI coding as returning to punch cards and insisting Washington must stay ahead of China."
+   ],
+   "sources": [
+    {
+     "name": "CBS News (Transcript)",
+     "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/"
+    },
+    {
+     "name": "CBS News (Takeaways)",
+     "url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/"
+    },
+    {
+     "name": "The Straits Times (AFP)",
+     "url": "https://www.straitstimes.com/world/united-states/anthropic-ceo-warns-we-dont-know-how-ai-models-work"
+    },
+    {
+     "name": "Unite.AI",
+     "url": "https://www.unite.ai/amodei-says-no-anthropic-model-is-too-dangerous-to-release/"
+    }
+   ]
+  },
+  {
+   "section": "AI",
+   "headline": "Meta cuts rival AI agents from WhatsApp today in US, India and UK as CMA investigates",
+   "standfirst": "Third-party personal assistants such as Instinct and Twin lose WhatsApp Business API access in most markets while European Economic Area, Brazilian and Turkish antitrust carve-outs hold.",
+   "body": [
+    "Meta's ban blocking third-party personal AI agents from the WhatsApp Business API takes effect today across the United States, India, the UK and most global markets, enforcing its rule that \"General purpose AI assistants are not permitted to use the WhatsApp Business API\". Startup Instinct (Noah Shinn) — which serves millions of users — is migrating to standalone Android and early-access iOS apps, US Rich Communication Services (RCS) text messaging, Telegram and Signal, while Paris-based Twin (Hugo Mercier, backed by more than $9m) received a 30-day termination notice on 5 December.",
+    "The European Economic Area, Brazil and Turkey remain temporarily exempt under regulatory interim orders. Following Meta's initial 15 January 2026 chatbot ban, the European Commission ordered free access restored in June — enabling OpenAI to return 1-800-ChatGPT in July — while Meta's challenge before the EU General Court (Case T-521/26) remains pending.",
+    "In Britain, the Competition and Markets Authority opened a Chapter II Competition Act 1998 investigation on 9 December, warning Meta may be abusing dominance by giving its own Muse assistant prominent WhatsApp placement since its 23 November UK launch while excluding rivals. The CMA is \"minded to impose interim measures\" restoring prior terms, though no order is yet in force as Muse passes 35 million downloads and 6.9 million daily active users."
+   ],
+   "sources": [
+    {
+     "name": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/WhatsApp-drops-rival-AI-agents-on-December-14-except-in-Europe.1476825.0.html"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+    },
+    {
+     "name": "GOV.UK (CMA)",
+     "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
+    }
+   ]
+  },
+  {
+   "section": "AI",
+   "headline": "OpenAI enterprise sales ran 42% below Q4 target after GPT-6.2 Astra stumble",
+   "standfirst": "Internal figures show major API clients slashed spending by 95 per cent two weeks after launch, accelerating Friday's GPT-6.3 rollout ahead of a targeted 2027 listing.",
+   "body": [
+    "Internal financial data reviewed by the Wall Street Journal showed OpenAI missed fourth-quarter monthly revenue goals across nearly every business line in November following a weak reception for GPT-6.2 Astra. Overall revenue rose 3 per cent month-on-month — with corporate sales up 1 per cent and consumer revenue up 6 per cent — stalling annualised revenue near $50bn (roughly 20 per cent below target), while enterprise product sales ran 42 per cent behind Q4 goals and advertising trailed by nearly 20 per cent.",
+    "Combined spending on high-tier GPT-6.2 Astra by GitHub, trading firm Jane Street and model router OpenRouter plunged 95 per cent roughly two weeks after launch compared with its predecessor at the same stage, accounting for around half the model's shortfall as OpenRouter share shifted to Google's Gemini 4 Neon. OpenAI did not publicly confirm the figures, though chief executive Sam Altman apologised on X, saying \"sorry about the previous one\".",
+    "With roughly $750bn in compute procurement commitments through 2030 and reported 2026 cash burn running at $45bn against a $25bn plan ahead of a prospective first-half 2027 IPO, OpenAI rushed out GPT-6.3 Astra on Friday just three weeks after 6.2. The update tripled subscriber quotas at no extra cost and introduced estimated per-task pricing ($1.01, stated as 47 per cent below Gemini 4 Neon and roughly 60 per cent below Anthropic's Claude Opus 5.5)."
+   ],
+   "sources": [
+    {
+     "name": "MLQ.ai",
+     "url": "https://mlq.ai/news/openai-reportedly-ran-42-behind-its-business-revenue-target-in-november/"
+    },
+    {
+     "name": "BigGo Finance",
+     "url": "https://finance.biggo.com/news/ebbbc8a4-39b1-4c6b-bb5c-16674c2eb2d3"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/08/openai-greg-brockman-leader-in-waiting-ipo-2027-most-likely-simple-business/"
+    }
+   ]
+  },
+  {
+   "section": "Technology",
+   "headline": "Huawei forecasts 10-trillion-parameter Chinese AI models on Ascend in 2027 after 1m chip shipments",
+   "standfirst": "Computing chief Zhang Xiwei pitched open-sourced CANN software and PyTorch/vLLM backends in Beijing as rotating chairman Eric Xu projected a tenfold Ascend expansion over five years.",
+   "body": [
+    "Chinese foundation models will jump \"from T level to 10T level\" in parameter scale next year on Huawei's Ascend AI accelerators, Huawei computing product line president Zhang Xiwei told the 2026 Ascend Open Source Software Conference in Beijing on Saturday. Zhang said trillion-parameter open-source models are already trained natively on Ascend supernodes, though he did not name a 10-trillion-parameter model or developer.",
+    "Zhang emphasised software adoption over silicon specifications, reporting that outside contributors now make up more than 70 per cent of monthly active developers and over half of all code on Huawei's open-sourced CANN compute architecture, with native Ascend backends shipping in more than 90 AI communities across PyTorch, Triton, vLLM, SGLang and verl. Cited deployments included DeepSeek V4.1 Flash inference tuned for Ascend 950, Moonshot AI's Kimi K3.1 Pro completing day-zero supernode validation, MiniMax's 2.74-trillion-parameter M4 (1-million-token context, 4x per-token KV-cache reduction) and a 15–30 per cent training throughput gain on China Telecom's Xing 4.1-Preview MoE.",
+    "Separately, rotating chairman Eric Xu Zhijun told employees in an intranet address published Friday that Ascend shipments topped 1 million units in 2026 and are projected to grow tenfold over five years despite US export controls, with Huawei on track for record annual revenue above 1 trillion yuan ($150bn), surpassing 2020's 891bn yuan peak."
+   ],
+   "sources": [
+    {
+     "name": "MLQ.ai",
+     "url": "https://mlq.ai/news/huawei-says-chinas-ai-models-will-jump-from-1t-to-10t-parameters-next-year/"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls"
+    }
+   ]
+  },
+  {
+   "section": "UK",
+   "headline": "Great Western Railway enters public ownership as 11th Great British Railways operator",
+   "standfirst": "FirstGroup's 30-year stewardship ended at 02:00 on Sunday, leaving only Avanti West Coast and CrossCountry outside state control.",
+   "body": [
+    "Great Western Railway (GWR) transferred into public ownership at 02:00 GMT on Sunday under state-owned Greater Western Railway Limited, ending FirstGroup's three-decade operation of routes linking London Paddington, the Thames Valley, south-west England and south Wales. Becoming the 11th franchise returned to Department for Transport control ahead of Great British Railways (GBR), GWR carries roughly 90 million passenger journeys annually; Transport Secretary Heidi Alexander said the network will now be \"run for passengers, not profit\".",
+    "The handover coincided with Sunday's national December timetable change, with existing advance, season and reward accounts remaining valid and Delay Repay arrangements unchanged. Between December and May 2027, GWR is adding 22,000 extra weekly seats — part of more than 700,000 weekly seats added across publicly owned operators — alongside 41,500 upgraded long-distance seats, 24-hour security monitoring at over 100 stations and the rollout of GBR Smart Wi-Fi switching automatically between 4G, 5G and satellite.",
+    "Cross-border services will coordinate with Transport for Wales (which remains Welsh Government-owned) through a GBR Wales National Division, while GWR trains already participate in free cross-operator rebooking during cancellations. Only two private passenger operators remain: Avanti West Coast transfers in March 2027, while CrossCountry has no confirmed date."
+   ],
+   "sources": [
+    {
+     "name": "Energy Radio",
+     "url": "https://energyradio.uk/gwr-great-western-railway-public-ownership-tickets/"
+    },
+    {
+     "name": "GOV.UK (DfT)",
+     "url": "https://www.gov.uk/government/news/platform-for-change-great-western-railway-moves-into-public-ownership-with-satellite-wifi-and-more-seats-to-improve-journeys"
+    },
+    {
+     "name": "RailAdvent",
+     "url": "https://www.railadvent.co.uk/2026/12/platform-for-change-great-western-railway-moves-into-public-ownership-with-satellite-wi-fi-and-more-seats-to-improve-journeys.html"
+    }
+   ]
+  },
+  {
+   "section": "UK",
+   "headline": "Bank of England expected to lift rates to 4.25% on Thursday despite stagnant UK output",
+   "standfirst": "Economists flipped from a hold consensus ahead of Wednesday's inflation data and a 26 per cent January energy cap jump, though former policymakers remain split over tightening after 0.0 per cent October GDP.",
+   "body": [
+    "A slim majority of economists and City traders now expect the Bank of England's Monetary Policy Committee (MPC) to raise Bank Rate by 25 basis points from 4.0 per cent to 4.25 per cent at noon on Thursday — a second consecutive monthly increase after November's first rise in over three years. In a Reuters poll published Friday, 34 of 60 economists backed a December hike (up from 46 per cent a day earlier), with an early weekly sample pointing to a 6–3 MPC vote split as markets price an over-80 per cent probability.",
+    "Expectations shifted amid warnings that Middle East energy-price shocks could push inflation towards 5 per cent in 2027, with Wednesday's official figures forecast to show November CPI ticking up from 3.6 per cent to 3.7 per cent ahead of a 26 per cent household energy price-cap increase in January. Prime Minister Andy Burnham's government plans breathing-space measures, including energy-bill VAT cuts and £100 payments, in Thursday's 10-year plan.",
+    "Former BoE policymakers remain divided after Friday's ONS data showed October GDP flatlining at 0.0 per cent: former deputy governor Howard Davies warned the Bank risks falling behind and will \"definitely do a quarter\" point, joined by ex-MPC member Michael Saunders, whereas Sushil Wadhwani and former deputy governor Charlie Bean favour holding until February given cooling Decision Maker Panel pay-growth expectations (slowing from 3.9 per cent to 3.4 per cent)."
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row"
+    },
+    {
+     "name": "Euronext (Reuters)",
+     "url": "https://live.euronext.com/en/financial-news/boe-hike-rates-425-december-17-majority-view-flips-hold-poll"
+    }
+   ]
+  },
+  {
+   "section": "Formula 1",
+   "headline": "Aston Martin terminates Ondas F1 sponsorship immediately after staff resignations over IDF drone deal",
+   "standfirst": "Silverstone ended its four-year partnership with the Florida-based tactical-drone supplier just 26 days after announcing it following internal walkouts over promotional work.",
+   "body": [
+    "Aston Martin Aramco announced on Sunday evening it has terminated its commercial partnership with US defence technology firm Ondas, stating the team decided to \"end its relationship with Ondas with immediate effect\". The split came hours after The Guardian reported that several Aston Martin employees resigned when asked to create marketing materials for the Florida-based manufacturer, which won an Israeli Ministry of Defence tender in August to supply tactical one-way attack drones to the Israel Defense Forces.",
+    "Unveiled quietly on 18 November before the Las Vegas Grand Prix as a deal through 2029 billed as an engineering and technology exchange, Ondas branding ran on the nose cones of Fernando Alonso and Lance Stroll's AMR26s in Las Vegas, Qatar and Abu Dhabi and had been scheduled to appear on race suits from 2027. Aston Martin declined to comment on the staff departures, while rival teams, Formula 1 and the FIA were reportedly given no advance notice.",
+    "Formula 1 has no formal vetting mechanism for team commercial deals beyond requiring sponsors to be legally permitted to advertise in host countries, leaving reputational risk to individual teams. The abrupt cancellation echoes Mercedes ending its Kingspan partnership a week after its December 2021 announcement over Grenfell Tower backlash."
+   ],
+   "sources": [
+    {
+     "name": "Autosport",
+     "url": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-f1-staff-quit-israeli-military-drone-maker-ondas"
+    },
+    {
+     "name": "Crash.net",
+     "url": "https://www.crash.net/f1/news/1112374/1/aston-martin-terminates-controversial-sponsorship-deal-isreal-linked-defence-firm"
+    }
+   ]
+  },
+  {
+   "section": "Formula 1",
+   "headline": "McLaren commits to Mercedes for 2030 V8 era despite supply squeeze as Stella backs Piastri",
+   "standfirst": "Zak Brown said Woking has no backup plan beyond extending its Mercedes power-unit deal even if proposed rules cap manufacturers at two teams, while Oscar Piastri's 2026 car-adaptation headache is deemed solved.",
+   "body": [
+    "McLaren chief executive Zak Brown confirmed the team has made no contingency plans beyond retaining Mercedes power for Formula 1's 2030 2.1-litre turbocharged V8 cycle, declaring Woking is \"all in on Mercedes\" after the FIA World Motor Sport Council ratified the 2030 framework in Shanghai. The rules cut minimum power-unit mass to 150 kg, switch to sustainable fuels and trim hybrid deployment to roughly 100 kW plus a 100 kW overtake mode, with final power-unit regulations due in June 2027 and chassis rules by end-2027.",
+    "Although the published council decision omits customer limits, the FIA framework reportedly aims to cap manufacturers at two teams — works plus one customer — forcing Mercedes to drop at least one of McLaren, Alpine and Williams when all three deals expire at the end of 2030, subject to an FIA mandate clause for any unplaced constructor. Mercedes deputy team principal Bradley Lord called strong customer squads a net positive, while Cadillac's shift from Ferrari to General Motors power in 2030 frees a Ferrari slot alongside Audi's stated target of adding a customer team.",
+    "Separately on Sunday, McLaren team principal Andrea Stella said Oscar Piastri's 2026 adaptation struggles under low-downforce regulations — where clean driving inputs failed to yield competitive lap time — are \"resolved for good\" after closing-round setup and driving changes delivered three consecutive podiums including P2 in Abu Dhabi."
+   ],
+   "sources": [
+    {
+     "name": "Motorsport Week",
+     "url": "https://www.motorsportweek.com/2026/12/12/mclaren-will-use-mercedes-v8-engines-for-f1-2030-season-says-ceo-zak-brown/"
+    },
+    {
+     "name": "Formula1.com",
+     "url": "https://www.formula1.com/en/latest/article/v8-power-unit-framework-approved-by-fia-for-2030.5sLuRsAlpez9ili2KgTaQo"
+    },
+    {
+     "name": "Formula Live Pulse",
+     "url": "https://blog.f1livepulse.com/mercedes-2030-engine-squeeze-williams-alpine"
+    },
+    {
+     "name": "RacingNews365",
+     "url": "https://racingnews365.com/mclaren-deliver-ominous-oscar-piastri-message-after-solving-f1-headache"
+    }
+   ]
+  }
+ ],
+ "today": [
+  "Monday 14 December: G20 Leaders' Summit opens at Trump National Doral in Miami (14–15 Dec); Meta's ban on third-party general-purpose AI agents on WhatsApp takes effect across the US, India and UK; contested Delaware bankruptcy sale hearings open for Character.AI at 14:30 UK time (14–15 Dec); McLaren Racing LIVE In Conversation takes place at The O2 in London tonight with Lando Norris, Oscar Piastri, Andrea Stella and Zak Brown; House of Lords holds day six of committee scrutiny on the Representation of the People Bill's overseas-donation rules.",
+  "Tuesday 15 December: US BIS interim final rule 2026-25447 imposing worldwide Regional Stability licences on backside-power delivery and quantum tech takes effect upon Federal Register publication; UK labour-market and wage figures are released; Donald Trump and Xi Jinping hold a bilateral dinner at Mar-a-Lago as the G20 concludes; Meta's free API week for Muse Ember 1.1 ends at 07:59 UK time Wednesday.",
+  "Wednesday 16 – Thursday 17 December: UK November CPI inflation release and ESA BepiColombo MPO release of Mio's sunshield (16 Dec); Bank of England interest rate decision at 12:00 UK time, expected publication of Andy Burnham's 10-year Plan for Britain ahead of Parliament's Christmas recess, Thames Water creditor meetings on its debt-extension restructuring plan, and US Senate Banking hearing with Commerce Secretary Howard Lutnick on Nvidia export controls (17 Dec)."
+ ],
+ "briefs": [
+  {
+   "text": "UK Maritime Trade Operations logged an outbound tanker hit by an unknown projectile 11 nautical miles north-east of Limah, Oman at 00:05 UTC on Monday causing an onboard fire with no casualties, hours after US Central Command dismissed Iran's Revolutionary Guards claim that five tankers struck sea mines in Strait of Hormuz lanes.",
+   "source": {
+    "name": "Seatrade Maritime",
+    "url": "https://www.seatrade-maritime.com/security/two-confirmed-attacks-in-hormuz-as-us-and-iran-trade-counter-claims"
+   }
+  },
+  {
+   "text": "Saudi Defence Minister Prince Khalid bin Salman flew to Miami on Sunday to meet US President Donald Trump and Secretary of State Marco Rubio, carrying a message from Crown Prince Mohammed bin Salman urging de-escalation with Iran amid fears renewed strikes could prompt retaliation against Gulf energy infrastructure.",
+   "source": {
+    "name": "Iran International",
+    "url": "https://www.iranintl.com/en/202612131081"
+   }
+  },
+  {
+   "text": "The death toll from Saturday's explosions at Serbia's state-owned Prva Iskra explosives plant in Barič climbed to at least 14 with over 1,770 injured as national mourning began on Sunday and acting President Aleksandar Čupić ordered tighter security across defence facilities while prosecutors probe possible sabotage.",
+   "source": {
+    "name": "CBS News",
+    "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
+   }
+  },
+  {
+   "text": "Sixteen-year-old McLaren Driver Development Programme racer Dries Van Langendonck became the youngest recipient and first driver below Formula 3 to win FIA Rookie of the Year in Shanghai after clinching the 2026 British Formula 4 title by 48.5 points and the Formula Winter Series ahead of stepping up to FREC in 2027.",
+   "source": {
+    "name": "McLaren Racing",
+    "url": "https://www.mclaren.com/racing/formula-1/2026/dries-van-langendonck-wins-2026-fia-rookie-of-the-year/"
+   }
+  },
+  {
+   "text": "Westminster enters its final four sitting days before Thursday's Christmas recess with peers debating Russian-income disclosures and foreign political donation curbs in the Representation of the People Bill, a Lords compromise requiring a 12-month cyber-rules review statement, and independent MP Carla Lockhart's Tuesday bill on removing convicted Stormont ministers.",
+   "source": {
+    "name": "Hansard Society",
+    "url": "https://www.hansardsociety.org.uk/news/parliament-matters-bulletin-14-december-2026"
+   }
+  }
+ ]
+}
